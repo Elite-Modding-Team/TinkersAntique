@@ -1,6 +1,7 @@
 package slimeknights.tconstruct.smeltery;
 
 import com.google.common.collect.ImmutableSet;
+import com.google.common.collect.Lists;
 import com.google.common.eventbus.Subscribe;
 import it.unimi.dsi.fastutil.objects.Object2IntOpenHashMap;
 import it.unimi.dsi.fastutil.objects.Object2ObjectOpenHashMap;
@@ -29,6 +30,7 @@ import net.minecraftforge.fluids.Fluid;
 import net.minecraftforge.fluids.FluidRegistry;
 import net.minecraftforge.fluids.FluidStack;
 import net.minecraftforge.fml.common.Loader;
+import net.minecraftforge.fml.common.ProgressManager;
 import net.minecraftforge.fml.common.SidedProxy;
 import net.minecraftforge.fml.common.event.FMLInitializationEvent;
 import net.minecraftforge.fml.common.event.FMLPostInitializationEvent;
@@ -955,9 +957,15 @@ public class TinkerSmeltery extends TinkerPulse {
       }
     }
 
+    ArrayList<IRecipe> recipes = Lists.newArrayList(CraftingManager.REGISTRY);
+    ProgressManager.ProgressBar bar = ProgressManager.push("Smeltery", recipes.size());
+
     // process recipes
     NBTTagList recipeList = new NBTTagList();
-    for(IRecipe recipe : CraftingManager.REGISTRY) {
+    for(IRecipe recipe : recipes) {
+
+      bar.step("Scanning Recipes");
+
       ItemStack output = recipe.getRecipeOutput();
       if(output.isEmpty() || TinkerRegistry.getMelting(output) != null) continue;
       if(blacklistSet.stream().anyMatch(blacklist -> OreDictionary.itemMatches(blacklist, output, false))) continue;
@@ -1016,6 +1024,8 @@ public class TinkerSmeltery extends TinkerPulse {
         }
       }
     }
+
+    ProgressManager.pop(bar);
 
     // write cache with mod list
     cacheNBT.setTag("Recipes", recipeList);
