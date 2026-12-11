@@ -22,7 +22,8 @@ public abstract class TinkerPage extends PageContent {
 
   public void addTitle(ArrayList<BookElement> list, String titleText, boolean dropShadow, int y) {
     TextData title = new TextData(titleText);
-    title.scale = 1.2f;
+    // whole scale, a fractional one draws strokes of uneven width
+    title.scale = 1f;
     title.underlined = true;
     title.dropshadow = dropShadow;
 
