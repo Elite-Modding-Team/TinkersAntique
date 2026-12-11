@@ -122,7 +122,8 @@ public class ContainerCraftingStation extends ContainerTinkerStation<TileCraftin
     }
 
     if(inventoryTE != null) {
-      addSubContainer(new ContainerSideInventory(inventoryTE, accessDir, -6 - 18 * 6, 8, 6), false);
+      // use 9 columns so the inventory is displayed in the same order as a vanilla chest (9 slots per row)
+      addSubContainer(new ContainerSideInventory(inventoryTE, accessDir, -6 - 18 * 9, 8, 9), false);
     }
 
     this.addPlayerInventory(playerInventory, 8, 84);
