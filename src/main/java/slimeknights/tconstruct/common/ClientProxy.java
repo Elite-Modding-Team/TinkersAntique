@@ -30,6 +30,7 @@ import slimeknights.tconstruct.common.config.Config;
 import slimeknights.tconstruct.library.TinkerRegistry;
 import slimeknights.tconstruct.library.Util;
 import slimeknights.tconstruct.library.book.TinkerBook;
+import slimeknights.tconstruct.library.client.BookFontRenderer;
 import slimeknights.tconstruct.library.client.CustomFontRenderer;
 import slimeknights.tconstruct.library.client.CustomTextureCreator;
 import slimeknights.tconstruct.library.client.crosshair.CrosshairRenderEvents;
@@ -137,7 +138,7 @@ public abstract class ClientProxy extends CommonProxy {
 
 
     // Font Renderer for the tinker books
-    FontRenderer bookRenderer = new CustomFontRenderer(mc.gameSettings,
+    FontRenderer bookRenderer = new BookFontRenderer(mc.gameSettings,
                                                        new ResourceLocation("textures/font/ascii.png"),
                                                        mc.renderEngine);
     bookRenderer.onResourceManagerReload(resourceManager);

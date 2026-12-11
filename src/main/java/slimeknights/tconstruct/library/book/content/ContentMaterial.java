@@ -73,17 +73,19 @@ public class ContentMaterial extends TinkerPage {
     int y = top + 10;
     int x = left + 10;
     int w = GuiBook.PAGE_WIDTH / 2 - 10;
+    // head and extra stats get a little more room, so that their longest line ("Mining Level: Obsidian") does not touch the handle column
+    int statW = w + 4;
 
     LinkedHashSet<ITrait> allTraits = new LinkedHashSet<>();
 
     // head stats
-    addStatsDisplay(x, y, w, list, allTraits, MaterialTypes.HEAD);
-    // handle
-    addStatsDisplay(x + w, y, w - 10, list, allTraits, MaterialTypes.HANDLE);
+    addStatsDisplay(x, y, statW, list, allTraits, MaterialTypes.HEAD);
+    // handle, starts after the head stats and keeps the same right edge
+    addStatsDisplay(x + statW, y, w - 14, list, allTraits, MaterialTypes.HANDLE);
 
     // extra
     y += 65 + 10 * material.getAllTraitsForStats(MaterialTypes.HEAD).size();
-    addStatsDisplay(x, y, w, list, allTraits, MaterialTypes.EXTRA);
+    addStatsDisplay(x, y, statW, list, allTraits, MaterialTypes.EXTRA);
 
     // inspirational quote
     String flavour = parent.parent.parent.strings.get(String.format("%s.flavour", material.getIdentifier()));
