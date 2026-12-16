@@ -1,0 +1,21 @@
+{
+  "tool": "cleaver",
+  "text": [
+    {
+      "text": "Le Couperet est une arme offensive lourde. Ses coups sont puissants, mais il est difficile à manier."
+    },
+    {
+      "text": "\n"
+    },
+    {
+      "text": "Chaque coup fatal a une chance de décapiter l'ennemi. Qu'on leur coupe la tête\u00a0!"
+    }
+  ],
+  "properties": [
+    "Nécessite une forge d'outils",
+    "Arme offensive",
+    "Gros dégâts, mais lent",
+    "Décapitation II",
+    "À deux mains, pas de main secondaire"
+  ]
+}

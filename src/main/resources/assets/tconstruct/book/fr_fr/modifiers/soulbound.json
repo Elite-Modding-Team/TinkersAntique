@@ -1,0 +1,21 @@
+{
+  "modifier": "soulbound",
+  "text": [
+    {
+      "text": "L'accord parfait. Vous aimez votre outil. Même la mort ne peut vous en séparer."
+    }
+  ],
+  "effects": [
+    "L'outil reste dans votre inventaire après la mort",
+    "Usage unique",
+    "Ne nécessite PAS de modificateur"
+  ],
+  "demoTool": [
+    "tconstruct:broadsword",
+    "tconstruct:cleaver",
+    "tconstruct:pickaxe",
+    "tconstruct:hammer",
+    "tconstruct:shortbow",
+    "tconstruct:arrow"
+  ]
+}

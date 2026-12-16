@@ -1,0 +1,12 @@
+{
+  "title": "",
+  "text": [
+    {
+      "text": "Le réservoir de Tinker mesure de 3x3 à 11x11, pour une hauteur d'au moins 3. Plus la structure est grande, plus le réservoir l'est. Elle exige un sol, un plafond et un cadre sur toute la structure"
+    },
+    {
+      "text": "Le réservoir de Tinker peut être construit avec n'importe quelle combinaison de blocs calcinés, de verre et de drains. Le sol et le cadre du plafond doivent être en blocs calcinés ou en drains. Un seul contrôleur est requis\u00a0; il peut être placé sur n'importe quelle couche sauf le plafond, et pas sur les bords extérieurs du cadre. Le plafond accepte aussi les dalles et les escaliers, même dans le cadre, s'ils sont orientés vers le bas.",
+      "paragraph": true
+    }
+  ]
+}

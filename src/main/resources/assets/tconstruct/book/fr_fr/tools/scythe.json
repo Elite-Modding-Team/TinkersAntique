@@ -1,0 +1,21 @@
+{
+  "tool": "scythe",
+  "text": [
+    {
+      "text": "La Faux est un large outil de moisson. Elle est efficace sur les plantes et attaque les ennemis sur une large zone."
+    },
+    {
+      "text": "\n"
+    },
+    {
+      "text": "Un clic droit sur des cultures ou de la canne à sucre récolte et replante toutes les plantes arrivées à maturité dans la zone."
+    }
+  ],
+  "properties": [
+    "Nécessite une forge d'outils",
+    "Attaque de zone",
+    "Récolte de zone 3x3",
+    "Efficace sur les cultures et les plantes",
+    "Clic-droit\u00a0: récolte et replante en zone"
+  ]
+}

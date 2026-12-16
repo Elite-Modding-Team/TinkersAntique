@@ -1,0 +1,11 @@
+{
+  "title": "Le four calciné",
+  "image": {
+    "file": "tconstruct:textures/gui/book/seared_furnace.png"
+  },
+  "text": [
+    {
+      "text": "Le four calciné est le maître de tous les fours\u00a0: il cuit des quarts de pile à la fois et fait cuire la nourriture plus vite."
+    }
+  ]
+}

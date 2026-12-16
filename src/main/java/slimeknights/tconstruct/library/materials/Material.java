@@ -39,6 +39,10 @@ public class Material extends RecipeMatchRegistry {
   public static final Material UNKNOWN = new Material("unknown", TextFormatting.WHITE);
   public static final String LOC_Name = "material.%s.name";
   public static final String LOC_Prefix = "material.%s.prefix";
+  /** Optional: item name for a material without its own prefix. %1$s is the item, %2$s the material */
+  public static final String LOC_DefaultPrefix = "materials.prefix.default";
+  /** Optional: item name for several materials. %1$s is the item, %2$s the materials joined with "-" */
+  public static final String LOC_CombinedPrefix = "materials.prefix.combined";
 
   // How much the different items are "worth"
   // the values are used for both liquid conversion as well as part crafting
@@ -446,6 +450,11 @@ public class Material extends RecipeMatchRegistry {
           .sanitizeLocalizationString(identifier)), itemName);
     }
 
+    // languages where the material comes after the item can reorder it, e.g. "%1$s of %2$s"
+    if(I18n.canTranslate(LOC_DefaultPrefix)) {
+      return I18n.translateToLocalFormatted(LOC_DefaultPrefix, itemName, getLocalizedName());
+    }
+
     return getLocalizedName() + " " + itemName;
   }
 
@@ -482,6 +491,11 @@ public class Material extends RecipeMatchRegistry {
       sb.append("-");
       sb.append(material.getLocalizedName());
     }
+
+    if(I18n.canTranslate(LOC_CombinedPrefix)) {
+      return I18n.translateToLocalFormatted(LOC_CombinedPrefix, itemName, sb.toString());
+    }
+
     sb.append(" ");
     sb.append(itemName);
 

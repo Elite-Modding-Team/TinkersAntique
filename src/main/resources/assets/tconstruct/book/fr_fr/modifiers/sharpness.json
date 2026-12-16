@@ -1,0 +1,18 @@
+{
+  "modifier": "sharpness",
+  "text": [
+    {
+      "text": "Le quartz permet d'aiguiser et d'affûter le tranchant des armes. Plus on utilise de quartz, mieux on affûte la lame. Fonctionne aussi avec les objets contondants."
+    }
+  ],
+  "effects": [
+    "Augmente les dégâts d'attaque",
+    "Chaque arme évolue différemment",
+    "Plusieurs niveaux"
+  ],
+  "demoTool": [
+    "tconstruct:broadsword",
+    "tconstruct:cleaver",
+    "tconstruct:arrow"
+  ]
+}

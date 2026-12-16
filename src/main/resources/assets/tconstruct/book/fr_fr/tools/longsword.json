@@ -1,0 +1,19 @@
+{
+  "tool": "longsword",
+  "text": [
+    {
+      "text": "L'Épée longue est une arme offensive. On l'utilise souvent pour charger au combat à pleine vitesse. Elle est plus lente que l'Épée large, mais profite mieux des dégâts."
+    },
+    {
+      "text": "\n"
+    },
+    {
+      "text": "Maintenir le clic droit prépare une fente, qui permet d'effectuer un court bond."
+    }
+  ],
+  "properties": [
+    "Dégâts supérieurs à la moyenne, mais plus lente",
+    "Clic-droit\u00a0: fente",
+    "Pas de main secondaire"
+  ]
+}

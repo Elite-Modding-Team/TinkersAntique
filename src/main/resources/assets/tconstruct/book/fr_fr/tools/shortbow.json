@@ -1,0 +1,20 @@
+{
+  "tool": "shortbow",
+  "text": [
+    {
+      "text": "L'Arc court est une option rapide et agile pour le combat à distance. Il tire plus vite que son cousin vanilla et permet de se déplacer plus vite, au prix de dégâts réduits."
+    },
+    {
+      "text": "\n"
+    },
+    {
+      "text": "Pour transformer vos ennemis en pelote d'épingles, c'est l'arc qu'il vous faut."
+    }
+  ],
+  "properties": [
+    "Rapide et mobile",
+    "Utilise les flèches de Tinker",
+    "Utilisable avec les flèches vanilla",
+    "Peut utiliser des flèches ordinaires, moins efficaces"
+  ]
+}

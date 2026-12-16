@@ -1,0 +1,19 @@
+{
+  "modifier": "reinforced",
+  "text": [
+    {
+      "text": "Ajouter une plaque de renfort à l'outil semble améliorer sa durabilité et le rendre plus solide."
+    }
+  ],
+  "effects": [
+    "Ajoute une chance de ne pas consommer de durabilité",
+    "Se cumule avec les niveaux précédents de Renforcé",
+    "Plusieurs niveaux"
+  ],
+  "demoTool": [
+    "tconstruct:pickaxe",
+    "tconstruct:hammer",
+    "tconstruct:shortbow",
+    "tconstruct:arrow"
+  ]
+}

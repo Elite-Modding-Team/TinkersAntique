@@ -1,0 +1,18 @@
+{
+  "modifier": "beheading",
+  "text": [
+    {
+      "text": "Travailler une perle d'Ender et un peu d'obsidienne sur une arme a l'étrange effet de séparer la tête de la cible de son corps. Juste un petit peu sur le dessus\u00a0?"
+    }
+  ],
+  "effects": [
+    "Les ennemis lâchent leur tête",
+    "Ajouter de l'obsidienne et des perles d'Ender augmente les chances de décapitation",
+    "Plusieurs niveaux"
+  ],
+  "demoTool": [
+    "tconstruct:broadsword",
+    "tconstruct:cleaver",
+    "tconstruct:arrow"
+  ]
+}

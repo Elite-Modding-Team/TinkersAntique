@@ -21,33 +21,43 @@ public class HarvestLevels {
   private HarvestLevels() {
   } // non-instantiable
 
+  /** Names added by other mods. The names of the built-in levels are translated when they are asked for. */
   public static final Map<Integer, String> harvestLevelNames = Maps.newHashMap();
 
+  private static final Map<Integer, String> builtinColors = Maps.newHashMap();
+  private static final Map<Integer, String> builtinKeys = Maps.newHashMap();
+
   public static String getHarvestLevelName(int num) {
-    return harvestLevelNames.containsKey(num) ? harvestLevelNames.get(num) : String.valueOf(num);
+    // looked up each time: the language is not loaded yet when the mod initializes, so a name translated there stays in English
+    // custom names via resource pack.. deprecated
+    String key = String.format("%s%d", "gui.mining", num);
+    if(I18n.canTranslate(key)) {
+      return I18n.translateToLocal(key);
+    }
+    // and new
+    key = String.format("%s%d", "ui.mininglevel.", num);
+    if(I18n.canTranslate(key)) {
+      return I18n.translateToLocal(key);
+    }
+    if(harvestLevelNames.containsKey(num)) {
+      return harvestLevelNames.get(num);
+    }
+    if(builtinKeys.containsKey(num)) {
+      return builtinColors.get(num) + Util.translate(builtinKeys.get(num));
+    }
+    return String.valueOf(num);
   }
 
   public static void init() {
-    harvestLevelNames.put(STONE, TinkerMaterials.stone.getTextColor() + Util.translate("ui.mininglevel.stone"));
-    harvestLevelNames.put(IRON, TinkerMaterials.iron.getTextColor() + Util.translate("ui.mininglevel.iron"));
-    harvestLevelNames.put(DIAMOND, TextFormatting.AQUA + Util.translate("ui.mininglevel.diamond"));
-    harvestLevelNames.put(OBSIDIAN, TinkerMaterials.obsidian.getTextColor() + Util.translate("ui.mininglevel.obsidian"));
-    harvestLevelNames.put(COBALT, TinkerMaterials.cobalt.getTextColor() + Util.translate("ui.mininglevel.cobalt"));
+    addBuiltin(STONE, TinkerMaterials.stone.getTextColor(), "ui.mininglevel.stone");
+    addBuiltin(IRON, TinkerMaterials.iron.getTextColor(), "ui.mininglevel.iron");
+    addBuiltin(DIAMOND, TextFormatting.AQUA.toString(), "ui.mininglevel.diamond");
+    addBuiltin(OBSIDIAN, TinkerMaterials.obsidian.getTextColor(), "ui.mininglevel.obsidian");
+    addBuiltin(COBALT, TinkerMaterials.cobalt.getTextColor(), "ui.mininglevel.cobalt");
+  }
 
-    // custom names via resource pack.. deprecated
-    String base = "gui.mining";
-    int i = 0;
-    while(I18n.canTranslate(String.format("%s%d", base, i))) {
-      harvestLevelNames.put(i, I18n.translateToLocal(String.format("%s%d", base, i)));
-      i++;
-    }
-
-    // and new
-    base = "ui.mininglevel.";
-    i = 0;
-    while(I18n.canTranslate(String.format("%s%d", base, i))) {
-      harvestLevelNames.put(i, I18n.translateToLocal(String.format("%s%d", base, i)));
-      i++;
-    }
+  private static void addBuiltin(int level, String color, String key) {
+    builtinColors.put(level, color);
+    builtinKeys.put(level, key);
   }
 }

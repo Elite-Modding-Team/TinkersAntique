@@ -1,0 +1,16 @@
+{
+  "modifier": "incognito",
+  "text": [
+    {
+      "text": "C'est plus de la réalité que de l'illusion\u00a0! Pour le bricoleur chevronné qui vise des avantages ingénieux mais une apparence soignée."
+    }
+  ],
+  "effects": [
+    "Masque visuellement tous les modificateurs",
+    "Fait bon usage des éponges humides",
+    "Ne nécessite aucun modificateur"
+  ],
+  "demoTool": [
+    "tconstruct:pickaxe"
+  ]
+}

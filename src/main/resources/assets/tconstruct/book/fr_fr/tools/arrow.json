@@ -1,0 +1,19 @@
+{
+  "tool": "arrow",
+  "text": [
+    {
+      "text": "Les flèches sont des projectiles mortels, tirés à l'arc. Elles permettent plusieurs tirs et peuvent être ramassées."
+    },
+    {
+      "text": "\n"
+    },
+    {
+      "text": "Les dégâts dépendent de l'arc comme des flèches. Les matériaux offrent un large éventail de comportements."
+    }
+  ],
+  "properties": [
+    "Munitions pour arcs",
+    "Peut être ramassée",
+    "Une pile contient de nombreux tirs"
+  ]
+}

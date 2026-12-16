@@ -6,10 +6,12 @@ import net.minecraft.item.Item;
 import net.minecraft.item.ItemStack;
 import net.minecraft.nbt.NBTTagCompound;
 import net.minecraft.util.NonNullList;
+import net.minecraft.util.text.translation.I18n;
 import net.minecraft.world.World;
 
 import java.util.Collection;
 import java.util.List;
+import java.util.Locale;
 
 import javax.annotation.Nonnull;
 import javax.annotation.Nullable;
@@ -74,7 +76,13 @@ public class Pattern extends Item implements IPattern {
       return Util.translate(unloc + ".blank");
     }
 
-    return Util.translateFormatted(unloc + ".name", part.getItemStackDisplayName(ItemStack.EMPTY));
+    String partName = part.getItemStackDisplayName(ItemStack.EMPTY);
+    // languages that put the part name inside a phrase, e.g. "Moule à tête de pioche", need it in lowercase
+    if(I18n.canTranslate(unloc + ".name_lowercase") && !partName.isEmpty()) {
+      partName = partName.substring(0, 1).toLowerCase(Locale.ROOT) + partName.substring(1);
+      return Util.translateFormatted(unloc + ".name_lowercase", partName);
+    }
+    return Util.translateFormatted(unloc + ".name", partName);
   }
 
   public static ItemStack setTagForPart(ItemStack stack, Item toolPart) {

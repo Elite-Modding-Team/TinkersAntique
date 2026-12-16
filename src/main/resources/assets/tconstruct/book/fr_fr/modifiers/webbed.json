@@ -1,0 +1,18 @@
+{
+  "modifier": "webbed",
+  "text": [
+    {
+      "text": "Toutes ces toiles d'araignée collantes doivent bien servir à quelque chose. Ralentissez vos ennemis avec\u00a0!"
+    }
+  ],
+  "effects": [
+    "Chaque niveau augmente la durée du ralentissement",
+    "Au ralenti",
+    "Plusieurs niveaux"
+  ],
+  "demoTool": [
+    "tconstruct:pickaxe",
+    "tconstruct:broadsword",
+    "tconstruct:arrow"
+  ]
+}

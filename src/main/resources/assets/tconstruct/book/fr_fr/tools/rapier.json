@@ -1,0 +1,21 @@
+{
+  "tool": "rapier",
+  "text": [
+    {
+      "text": "La Rapière est une arme spéciale qui compte sur des coups rapides pour vaincre les ennemis (en armure). Chaque coup de rapière contourne en partie l'armure de la cible."
+    },
+    {
+      "text": "\n"
+    },
+    {
+      "text": "Un clic droit effectue un court pas en arrière, qui permet d'esquiver rapidement les dégâts."
+    }
+  ],
+  "properties": [
+    "Rapide, faibles dégâts",
+    "50% de perforation d'armure",
+    "Ignore l'invulnérabilité",
+    "Clic-droit\u00a0: pas en arrière",
+    "Pas de main secondaire"
+  ]
+}

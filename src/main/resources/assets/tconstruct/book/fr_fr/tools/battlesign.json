@@ -1,0 +1,20 @@
+{
+  "tool": "battlesign",
+  "text": [
+    {
+      "text": "La Pancarte de guerre est une avancée technologique digne des zombies-cochons du monde entier. C'est une arme défensive qui fait aussi office de bouclier."
+    },
+    {
+      "text": "\n"
+    },
+    {
+      "text": "Bloquer procure une plus grande réduction des dégâts, en renvoie une petite partie et renvoie tous les projectiles."
+    }
+  ],
+  "properties": [
+    "Arme défensive",
+    "Faibles dégâts",
+    "Peut servir de bouclier",
+    "Bloquer renvoie les projectiles"
+  ]
+}

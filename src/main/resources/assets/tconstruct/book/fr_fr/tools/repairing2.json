@@ -1,0 +1,10 @@
+{
+  "image": {
+    "file": "tconstruct:textures/gui/book/inventory_repair.png"
+  },
+  "text": [
+    {
+      "text": "Pour cela, prenez simplement un kit d'affûtage du matériau voulu et placez-le dans une grille de fabrication avec l'outil."
+    }
+  ]
+}

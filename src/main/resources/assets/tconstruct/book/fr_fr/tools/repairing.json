@@ -1,0 +1,22 @@
+{
+  "title": "Réparation",
+  "text": [
+    {
+      "text": "Vos outils s'abîment à l'usage. Sans durabilité, ils se brisent.\u00a0:("
+    },
+    {
+      "text": "\n"
+    },
+    {
+      "text": "Pour y remédier, réparez-le. Inutile d'attendre qu'il casse\u00a0: vous pouvez le faire à tout moment\u00a0!"
+    },
+    {
+      "text": "Réparer est facile\u00a0: placez l'outil dans une station d'outils ou une forge et ajoutez des objets équivalents à sa tête. Si la tête compte plusieurs pièces, chaque matériau convient. Plusieurs matériaux à la fois accordent un bonus de durabilité.",
+      "paragraph": true
+    },
+    {
+      "text": "Vous pouvez aussi réparer vos outils au fond d'une mine ou en pleine aventure, loin de votre base.",
+      "paragraph": true
+    }
+  ]
+}

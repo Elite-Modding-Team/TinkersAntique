@@ -1,0 +1,21 @@
+{
+  "tool": "frypan",
+  "text": [
+    {
+      "text": "La Poêle est une arme lourde qui utilise son seul poids pour gêner les ennemis. Elle repousse naturellement."
+    },
+    {
+      "text": "\n"
+    },
+    {
+      "text": "Maintenir le clic droit prépare un coup puissant, si puissant qu'il inflige des dégâts bonus, repousse les ennemis plus loin et fait cuire les objets qu'ils lâchent."
+    }
+  ],
+  "properties": [
+    "Dégâts moyens",
+    "Recul naturel",
+    "Clic-droit\u00a0: coup chargé",
+    "Le coup chargé cuit la nourriture lâchée",
+    "Pas de main secondaire"
+  ]
+}

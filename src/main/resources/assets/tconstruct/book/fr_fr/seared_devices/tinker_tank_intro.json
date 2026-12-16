@@ -1,0 +1,11 @@
+{
+  "title": "Le réservoir de Tinker",
+  "image": {
+    "file": "tconstruct:textures/gui/book/tinker_tank.png"
+  },
+  "text": [
+    {
+      "text": "Le réservoir de Tinker est un réservoir géant, qui contient bien plus de liquide qu'une fonderie, mais sans chaleur\u00a0: pas d'alliages ni de fonte."
+    }
+  ]
+}

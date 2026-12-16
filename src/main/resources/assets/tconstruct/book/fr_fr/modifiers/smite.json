@@ -1,0 +1,18 @@
+{
+  "modifier": "smite",
+  "text": [
+    {
+      "text": "La puissance brute de la terre consacrée renforce votre arme, qui terrasse les ennemis depuis les hauteurs."
+    }
+  ],
+  "effects": [
+    "Inflige de gros dégâts aux morts-vivants",
+    "Plusieurs niveaux"
+  ],
+  "demoTool": [
+    "tconstruct:broadsword",
+    "tconstruct:cleaver",
+    "tconstruct:hammer",
+    "tconstruct:arrow"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "modifier": "mod_autosmelt",
+  "text": [
+    {
+      "text": "Faire fondre un cristal de lave au bout d'un outil lui donne le pouvoir d'un four."
+    }
+  ],
+  "effects": [
+    "Fait fondre les blocs récoltés",
+    "Incompatible avec Toucher de soie et avec le trait Auto-cuisson",
+    "Ne fonctionne pas sur les armes",
+    "Usage unique"
+  ],
+  "demoTool": [
+    "tconstruct:pickaxe",
+    "tconstruct:shovel",
+    "tconstruct:hatchet",
+    "tconstruct:kama",
+    "tconstruct:mattock",
+    "tconstruct:hammer",
+    "tconstruct:lumberaxe",
+    "tconstruct:excavator",
+    "tconstruct:scythe"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "modifier": "silktouch",
+  "text": [
+    {
+      "text": "Ajouter une grosse boule d'or et un tas de ficelle semble donner à l'outil des propriétés soyeuses."
+    },
+    {
+      "text": "\n"
+    },
+    {
+      "text": "Je n'arrive pas à croire que ce n'est pas du beurre\u00a0!"
+    }
+  ],
+  "effects": [
+    "Permet de récolter les blocs directement",
+    "Incompatible avec Chance et Auto-cuisson",
+    "Usage unique"
+  ],
+  "demoTool": [
+    "tconstruct:pickaxe",
+    "tconstruct:hammer"
+  ]
+}

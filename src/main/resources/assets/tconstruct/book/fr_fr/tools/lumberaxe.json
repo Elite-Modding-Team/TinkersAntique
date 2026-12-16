@@ -1,0 +1,21 @@
+{
+  "tool": "lumberaxe",
+  "text": [
+    {
+      "text": "La Hache lourde est un large outil de coupe. Elle peut abattre des arbres entiers ou récolter du bois sur une large zone."
+    },
+    {
+      "text": "\n"
+    },
+    {
+      "text": "Un arbre n'est détecté que s'il a des feuilles à son sommet."
+    }
+  ],
+  "properties": [
+    "Nécessite une forge d'outils",
+    "Outil de minage avancé",
+    "Abat des arbres entiers d'un coup",
+    "Minage de zone 3x3x3",
+    "Efficace sur le bois"
+  ]
+}

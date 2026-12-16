@@ -1,0 +1,17 @@
+{
+  "modifier": "extratrait",
+  "text": [
+    {
+      "text": "Prenez une pièce d'outil et gaufrez-la sur l'outil\u00a0! C'est comme remplacer la pièce, mais en mieux\u00a0! L'outil obtient les traits de la pièce en plus de ceux qu'il a déjà (mais pas ses statistiques)."
+    }
+  ],
+  "effects": [
+    "Ajoute les traits d'une autre pièce",
+    "Comme si l'on échangeait la pièce",
+    "Gaufrage définitif, non modifiable",
+    "Ne nécessite aucun modificateur"
+  ],
+  "demoTool": [
+    "tconstruct:pickaxe"
+  ]
+}

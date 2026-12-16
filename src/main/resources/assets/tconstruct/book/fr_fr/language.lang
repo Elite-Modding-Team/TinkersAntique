@@ -1,0 +1,54 @@
+// Sections
+intro=Introduction
+materials=Mat. d'outils
+bowmaterials=Mat. d'arc
+tools=Outils
+modifiers=Modificateurs
+seared_devices=Appareils
+
+repairing=Réparation
+offhand=Récolte à la main secondaire
+smeltery_intro=Fonderie
+cast_crafting=Fabrication de moules
+bolt_crafting=Fabrication de carreaux
+alloying=Alliage
+entity_melting=Fusion d'entités
+seared_furnace_intro=Four calciné
+tinker_tank_intro=Réservoir de Tinker
+
+modifier.effect=Effets :
+tool.properties=Propriétés :
+
+material.craft_partbuilder=Peut être fabriqué dans la table de construction
+material.craft_casting=Peut être coulé à partir de %s
+
+wood.flavour=Combien de bois une marmotte pourrait-elle lancer, si une marmotte pouvait lancer du bois ?
+stone.flavour=Solide comme le roc.
+flint.flavour=Le matériau idéal pour une famille moderne de l'âge de pierre. Yabba Dabba Doo !
+cactus.flavour=Tu vas te crever un œil, petit !
+bone.flavour=Vous avez un os avec moi ?
+obsidian.flavour=Dur comme le fer, mais fragile une fois façonné.
+prismarine.flavour=Demandez d'abord à votre gardien !
+endstone.flavour=J'ai tant essayé, et je suis allé si loin.
+paper.flavour=Très fragile, mais il supporte beaucoup de modifications.
+sponge.flavour=Qui vit dans un ananas dans la mer ?
+firewood.flavour=Très prisé des pyromanes.
+iron.flavour=Un choix séduisant.
+pigiron.flavour=D'abord on remue la queue, puis on frétille du groin. Grouik grouik grouik !
+knightslime.flavour=Gluant, métallique et pourtant de la pierre ? Fascinant !
+slime.flavour=Il paraît que je suis OOGLY GOO !
+blueslime.flavour=Étanche et rebondissant !
+magmaslime.flavour=Coule dans les veines du Nether.
+alubrass.flavour=Je l'appelle : Audace et Laiton.
+alumite.flavour=Très résistant et à la mode.
+netherrack.flavour=C'est fait de quoi, ça ?!
+cobalt.flavour=Je suis bleu, da ba dee da ba di, da ba dee da ba !
+ardite.flavour=Rien ne rime avec orange. N'est-ce pas ?
+manyullyn.flavour=Souvent prononcé « man-yu-lin ». Aussi appelé le métal qui coupe les étoiles.
+bloodbone.flavour=Du sang jusqu'à l'os !
+copper.flavour=Ne laissez pas ça ternir votre journée.
+bronze.flavour=Rendu populaire à l'âge du bronze !
+lead.flavour=Évitez de l'inhaler.
+silver.flavour=Tend à s'oxyder, mais très efficace contre les loups-garous.
+electrum.flavour=Parfait pour conduire l'électricité.
+steel.flavour=Le métal légendaire de la Société des Tinkers.

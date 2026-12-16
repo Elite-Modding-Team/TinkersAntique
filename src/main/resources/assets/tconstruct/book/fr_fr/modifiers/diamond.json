@@ -1,0 +1,21 @@
+{
+  "modifier": "diamond",
+  "text": [
+    {
+      "text": "Ajouter un diamant sur le tranchant d'un outil le rend plus résistant et élargit ce qu'il peut miner. En prime, c'est du plus bel effet."
+    }
+  ],
+  "effects": [
+    "Durabilité supplémentaire",
+    "Légère hausse des statistiques",
+    "Niveau de minage augmenté d'un cran, jusqu'à l'obsidienne",
+    "Usage unique",
+    "Fabuleux\u00a0!"
+  ],
+  "demoTool": [
+    "tconstruct:pickaxe",
+    "tconstruct:broadsword",
+    "tconstruct:shortbow",
+    "tconstruct:arrow"
+  ]
+}

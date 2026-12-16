@@ -1,0 +1,17 @@
+{
+  "modifier": "fiery",
+  "text": [
+    {
+      "text": "De la poudre de Blaze donne à l'outil une teinte incandescente. Les tranchants de l'arme ressemblent à des braises. Hélas, pas assez brillants pour servir de lumière."
+    }
+  ],
+  "effects": [
+    "Enflamme les ennemis",
+    "Inflige des dégâts de feu supplémentaires à l'impact",
+    "Plusieurs niveaux"
+  ],
+  "demoTool": [
+    "tconstruct:broadsword",
+    "tconstruct:arrow"
+  ]
+}
