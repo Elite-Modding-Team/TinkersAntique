@@ -1,0 +1,20 @@
+{
+  "tool": "bolt",
+  "text": [
+    {
+      "text": "Le Carreau est un projectile lourd qui perce l'armure. Chargé dans une arbalète, il inflige de gros dégâts et traverse la moitié de l'armure de la cible."
+    },
+    {
+      "text": "\n"
+    },
+    {
+      "text": "Les dégâts dépendent de l'arbalète comme des carreaux. La page Fabrication de carreaux explique comment fabriquer les pièces."
+    }
+  ],
+  "properties": [
+    "Munitions pour arbalètes",
+    "50% de perforation d'armure",
+    "Peut être ramassé",
+    "Une pile contient de nombreux tirs"
+  ]
+}

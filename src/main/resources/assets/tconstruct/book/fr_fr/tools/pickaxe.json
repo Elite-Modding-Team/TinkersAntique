@@ -1,0 +1,19 @@
+{
+  "tool": "pickaxe",
+  "text": [
+    {
+      "text": "La Pioche est un outil de minage précis. Elle est efficace sur la pierre et les minerais."
+    },
+    {
+      "text": "\n"
+    },
+    {
+      "text": "Elle casse des blocs, OK\u00a0?"
+    }
+  ],
+  "properties": [
+    "Outil de minage basique",
+    "C'est une pioche",
+    "Mine les blocs de pierre et assimilés"
+  ]
+}

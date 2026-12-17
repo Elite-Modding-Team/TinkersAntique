@@ -1,0 +1,18 @@
+{
+  "modifier": "necrotic",
+  "text": [
+    {
+      "text": "Placer l'os d'un squelette Wither sur un outil lui confère de sinistres pouvoirs de vol de vie."
+    }
+  ],
+  "effects": [
+    "Soigne en infligeant des dégâts",
+    "Ajoutez des os pour augmenter les soins",
+    "Plusieurs niveaux"
+  ],
+  "demoTool": [
+    "tconstruct:broadsword",
+    "tconstruct:cleaver",
+    "tconstruct:arrow"
+  ]
+}

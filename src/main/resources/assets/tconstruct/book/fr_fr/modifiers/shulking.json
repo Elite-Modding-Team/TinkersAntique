@@ -1,0 +1,19 @@
+{
+  "modifier": "shulking",
+  "text": [
+    {
+      "text": "Dotez votre outil du pouvoir d'un Shulker. Frappez les ennemis pour les laisser sans défense en plein vol."
+    }
+  ],
+  "effects": [
+    "Chaque point augmente la durée de flottement",
+    "Fait flotter les ennemis au loin",
+    "Hilarant",
+    "Niveau unique"
+  ],
+  "demoTool": [
+    "tconstruct:pickaxe",
+    "tconstruct:broadsword",
+    "tconstruct:arrow"
+  ]
+}

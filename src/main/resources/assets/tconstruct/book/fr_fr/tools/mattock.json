@@ -1,0 +1,19 @@
+{
+  "tool": "mattock",
+  "text": [
+    {
+      "text": "La Bêche-binette-hache est un outil polyvalent de précision. Elle est efficace sur le bois, la terre et les plantes."
+    },
+    {
+      "text": "\n"
+    },
+    {
+      "text": "Elle peut créer des chemins comme les pelles et inflige des dégâts respectables au combat."
+    }
+  ],
+  "properties": [
+    "Une pelle et une hache en un seul outil",
+    "Crée des chemins de terre",
+    "Efficace sur le bois, la terre et les plantes"
+  ]
+}

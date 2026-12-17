@@ -1,0 +1,20 @@
+{
+  "tool": "kama",
+  "text": [
+    {
+      "text": "Le Kama est un outil agricole polyvalent\u00a0: il fauche les plantes, laboure la terre et tond les animaux."
+    },
+    {
+      "text": "\n"
+    },
+    {
+      "text": "Un clic droit sur la terre la laboure. Un clic droit sur des cultures ou de la canne à sucre récolte et replante toutes les plantes arrivées à maturité dans la zone."
+    }
+  ],
+  "properties": [
+    "Laboure le sol",
+    "Récolte les cultures d'un clic droit",
+    "Tond les blocs et les animaux",
+    "Efficace sur les plantes"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "modifier": "mending_moss",
+  "text": [
+    {
+      "text": "De la mousse a poussé sur les bords usés de votre outil. L'enchanter avec un peu d'XP la fait fusionner avec l'outil, qui se restaure peu à peu."
+    }
+  ],
+  "effects": [
+    "Stocke l'XP ramassée",
+    "La capacité de stockage croît avec le niveau",
+    "Répare lentement l'outil",
+    "Doit être dans la barre d'accès rapide ou la main secondaire",
+    "Plusieurs niveaux"
+  ],
+  "demoTool": [
+    "tconstruct:pickaxe",
+    "tconstruct:broadsword",
+    "tconstruct:shortbow",
+    "tconstruct:arrow"
+  ]
+}

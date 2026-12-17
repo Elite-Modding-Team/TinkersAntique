@@ -1,0 +1,24 @@
+{
+  "modifier": "harvestheight",
+  "text": [
+    {
+      "text": "Avez-vous déjà rêvé que votre outil agisse sur une zone plus haute\u00a0? C'est désormais possible\u00a0!"
+    }
+  ],
+  "effects": [
+    "Augmente la hauteur de la zone affectée",
+    "N'affecte que les blocs",
+    "Ne fonctionne pas sur les armes",
+    "Peut être combiné avec Largeur++"
+  ],
+  "demoTool": [
+    "tconstruct:pickaxe",
+    "tconstruct:shovel",
+    "tconstruct:hatchet",
+    "tconstruct:mattock",
+    "tconstruct:hammer",
+    "tconstruct:lumberaxe",
+    "tconstruct:excavator",
+    "tconstruct:scythe"
+  ]
+}

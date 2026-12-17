@@ -1,0 +1,11 @@
+{
+  "title": "La fonderie",
+  "image": {
+    "file": "tconstruct:textures/gui/book/smeltery.png"
+  },
+  "text": [
+    {
+      "text": "Il existe de nombreuses fonderies. Mais celle-ci est la mienne. Et elle fait très bien fondre les choses."
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "title": "Fabrication de carreaux",
+  "text": [
+    {
+      "text": "Pour fabriquer des carreaux, il vous faut un cœur de carreau. On crée un cœur de carreau en plaçant une hampe de flèche dans une table de fonte et en y versant le matériau de la tête."
+    }
+  ],
+  "image": {
+    "file": "tconstruct:textures/gui/book/bolt_core.png",
+    "width": 150,
+    "height": 75
+  }
+}

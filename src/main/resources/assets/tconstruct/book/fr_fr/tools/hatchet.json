@@ -1,0 +1,20 @@
+{
+  "tool": "hatchet",
+  "text": [
+    {
+      "text": "La Hachette est un outil de coupe basique. Elle est efficace sur le bois et les feuilles. Casser des feuilles avec elle ne consomme pas de durabilité."
+    },
+    {
+      "text": "\n"
+    },
+    {
+      "text": "L'utiliser au combat permet de désactiver le bouclier de votre adversaire."
+    }
+  ],
+  "properties": [
+    "Outil de minage basique",
+    "Efficace sur le bois",
+    "Casse les feuilles très vite",
+    "Ne consomme pas de durabilité sur les feuilles"
+  ]
+}

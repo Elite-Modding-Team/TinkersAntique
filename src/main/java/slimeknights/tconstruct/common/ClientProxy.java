@@ -20,6 +20,8 @@ import net.minecraft.world.Explosion;
 import net.minecraft.world.World;
 import net.minecraftforge.client.model.ModelLoaderRegistry;
 import net.minecraftforge.common.MinecraftForge;
+import net.minecraftforge.fml.common.eventhandler.SubscribeEvent;
+import net.minecraftforge.fml.common.gameevent.TickEvent;
 
 import java.util.stream.Stream;
 
@@ -134,6 +136,8 @@ public abstract class ClientProxy extends CommonProxy {
       fontRenderer.setBidiFlag(mc.getLanguageManager().isCurrentLanguageBidirectional());
     }
     resourceManager.registerReloadListener(fontRenderer);
+    // the options screen only updates the vanilla font when the unicode option is toggled
+    MinecraftForge.EVENT_BUS.register(new FontFlagSync());
 
 
     // Font Renderer for the tinker books
@@ -145,6 +149,23 @@ public abstract class ClientProxy extends CommonProxy {
     TinkerBook.INSTANCE.fontRenderer = bookRenderer;
 
     MinecraftForge.EVENT_BUS.register(CrosshairRenderEvents.INSTANCE);
+  }
+
+  /** Keeps the tooltip font renderer on the same unicode and bidi setting as the vanilla one. The book keeps its own. */
+  public static class FontFlagSync {
+
+    @SubscribeEvent
+    public void onClientTick(TickEvent.ClientTickEvent event) {
+      if(event.phase != TickEvent.Phase.END || fontRenderer == null || mc.fontRenderer == null) {
+        return;
+      }
+      if(fontRenderer.getUnicodeFlag() != mc.fontRenderer.getUnicodeFlag()) {
+        fontRenderer.setUnicodeFlag(mc.fontRenderer.getUnicodeFlag());
+      }
+      if(fontRenderer.getBidiFlag() != mc.fontRenderer.getBidiFlag()) {
+        fontRenderer.setBidiFlag(mc.fontRenderer.getBidiFlag());
+      }
+    }
   }
 
   /** Register with name only, defaults to TiC domain */

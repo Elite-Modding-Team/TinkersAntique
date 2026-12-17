@@ -1,0 +1,19 @@
+{
+  "tool": "broadsword",
+  "text": [
+    {
+      "text": "L'Épée large est une arme polyvalente. Elle inflige des dégâts moyens et repousse les ennemis d'une attaque balayante, tout en laissant l'autre main libre."
+    },
+    {
+      "text": "\n"
+    },
+    {
+      "text": "Compatible avec d'autres armes ou outils tenus dans la main secondaire."
+    }
+  ],
+  "properties": [
+    "Dégâts moyens",
+    "Attaque balayante",
+    "Main secondaire utilisable"
+  ]
+}

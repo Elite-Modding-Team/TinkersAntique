@@ -1,0 +1,12 @@
+{
+  "title": "",
+  "text": [
+    {
+      "text": "Le four calciné peut avoir n'importe quelle taille de 3x3 à 11x11, pour une hauteur d'au moins 3. Les grandes structures augmentent le nombre d'objets pouvant cuire en même temps. Pour être valide, la structure exige un sol et un plafond, ainsi qu'un cadre sur les côtés (les cadres du plafond et du sol sont facultatifs)"
+    },
+    {
+      "text": "La structure peut être construite avec des blocs calcinés de tout type et un seul contrôleur. Au moins un réservoir de combustible doit être présent, placé sur un bord extérieur de la structure (voir l'image). Le plafond peut être remplacé par des dalles ou des escaliers, mais accepte sinon les mêmes blocs que le reste de la structure.",
+      "paragraph": true
+    }
+  ]
+}

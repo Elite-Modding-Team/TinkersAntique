@@ -1,0 +1,12 @@
+{
+  "title": "",
+  "text": [
+    {
+      "text": "La fonderie mesure de 3x3 à 11x11, pour une hauteur d'au moins 2. Les grandes structures augmentent le nombre d'objets pouvant fondre et la capacité en liquide. Elle exige un sol, mais ni plafond ni cadre."
+    },
+    {
+      "text": "La fonderie se construit avec n'importe quelle combinaison de blocs calcinés, de verre, de réservoirs et de drains, mais le sol doit être uniquement en blocs calcinés. Il faut aussi au moins un réservoir pour le combustible\u00a0; en ajouter augmente la quantité de combustible. Des robinets se fixent aux drains pour verser les fluides dans des tables et bassins de fonte, ou les fluides peuvent être pompés dans les drains avec des tuyaux d'autres mods.",
+      "paragraph": true
+    }
+  ]
+}

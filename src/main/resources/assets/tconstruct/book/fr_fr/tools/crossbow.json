@@ -1,0 +1,20 @@
+{
+  "tool": "crossbow",
+  "text": [
+    {
+      "text": "L'Arbalète est une puissante arme à distance qu'il faut charger au préalable. Ses carreaux infligent de gros dégâts et percent une partie de l'armure des ennemis. Les arbalètes profitent davantage des bonus de dégâts."
+    },
+    {
+      "text": "\n"
+    },
+    {
+      "text": "Le chargement est plutôt lent, mais un seul tir suffit souvent. Il suffit de faire mouche."
+    }
+  ],
+  "properties": [
+    "Nécessite une forge d'outils",
+    "Utilise les carreaux de Tinker",
+    "Perce en partie l'armure",
+    "Doit être chargée avant de tirer"
+  ]
+}

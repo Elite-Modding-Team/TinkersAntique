@@ -1,0 +1,17 @@
+{
+  "modifier": "bane_of_arthopods",
+  "text": [
+    {
+      "text": "Frapper une araignée avec son propre œil la fait reculer de peur. Un problème de nuisibles\u00a0? Voici la solution. Extermine les insectes."
+    }
+  ],
+  "effects": [
+    "Inflige de gros dégâts aux araignées et aux poissons d'argent",
+    "Plusieurs niveaux"
+  ],
+  "demoTool": [
+    "tconstruct:broadsword",
+    "tconstruct:hammer",
+    "tconstruct:arrow"
+  ]
+}

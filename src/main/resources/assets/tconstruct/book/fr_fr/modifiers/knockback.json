@@ -1,0 +1,17 @@
+{
+  "modifier": "knockback",
+  "text": [
+    {
+      "text": "Fixer un piston à l'outil et l'activer au bon moment semble projeter les créatures plus loin."
+    }
+  ],
+  "effects": [
+    "Ajoute du recul supplémentaire",
+    "Chaque piston augmente la distance de recul",
+    "Plusieurs niveaux"
+  ],
+  "demoTool": [
+    "tconstruct:broadsword",
+    "tconstruct:arrow"
+  ]
+}

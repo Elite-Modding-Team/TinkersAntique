@@ -1,0 +1,16 @@
+{
+  "modifier": "extramodifier",
+  "text": [
+    {
+      "text": "Vous êtes un aventurier chevronné, vous avez vaincu l'End et obtenu vos élytres. Que diriez-vous d'un emplacement de modificateur supplémentaire pour montrer jusqu'où vous êtes allé dans votre monde\u00a0?"
+    }
+  ],
+  "effects": [
+    "Ajoute un modificateur supplémentaire",
+    "Fait bon usage des têtes de Dragon Ender",
+    "Ne nécessite aucun modificateur (évidemment\u00a0!)"
+  ],
+  "demoTool": [
+    "tconstruct:pickaxe"
+  ]
+}

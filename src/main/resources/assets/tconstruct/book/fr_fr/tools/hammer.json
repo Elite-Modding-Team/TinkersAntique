@@ -1,0 +1,21 @@
+{
+  "tool": "hammer",
+  "text": [
+    {
+      "text": "Le Marteau est un large outil de minage. Il récolte les blocs sur une large zone et est efficace contre les morts-vivants."
+    },
+    {
+      "text": "\n"
+    },
+    {
+      "text": "Il est idéal pour dégager de grandes zones et pour les longues expéditions de minage."
+    }
+  ],
+  "properties": [
+    "Nécessite une forge d'outils",
+    "Outil de minage avancé",
+    "Minage de zone 3x3",
+    "Efficace sur la pierre et les minerais",
+    "Dégâts bonus contre les morts-vivants"
+  ]
+}

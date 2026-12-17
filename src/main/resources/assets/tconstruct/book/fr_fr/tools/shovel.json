@@ -1,0 +1,19 @@
+{
+  "tool": "shovel",
+  "text": [
+    {
+      "text": "La Pelle est un outil de creusement précis. Elle est efficace sur la terre, le sable, le gravier et la neige."
+    },
+    {
+      "text": "\n"
+    },
+    {
+      "text": "Un clic droit sur de l'herbe ou de la terre crée des chemins."
+    }
+  ],
+  "properties": [
+    "Outil de minage basique",
+    "Efficace sur la terre, le sable et le gravier",
+    "Peut créer des chemins"
+  ]
+}

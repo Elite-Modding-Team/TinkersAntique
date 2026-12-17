@@ -1,0 +1,17 @@
+{
+  "modifier": "fortify",
+  "text": [
+    {
+      "text": "Plus dur, meilleur, plus rapide, plus fort\u00a0! Applique à l'outil le niveau de minage du matériau utilisé."
+    }
+  ],
+  "effects": [
+    "Augmente le niveau de minage",
+    "Le niveau de minage dépend du matériau utilisé",
+    "Peut aussi réduire le niveau",
+    "Ne nécessite aucun modificateur"
+  ],
+  "demoTool": [
+    "tconstruct:pickaxe"
+  ]
+}

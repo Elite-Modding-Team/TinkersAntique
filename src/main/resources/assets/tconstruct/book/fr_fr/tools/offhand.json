@@ -1,0 +1,13 @@
+{
+  "title": "Récolte à la main secondaire",
+  "text": [
+    {
+      "text": "Les outils de Tinker permettent de récolter des blocs avec les deux mains. Pour cela, placez simplement dans la main secondaire un outil capable de récolter des blocs, et tenez-en un autre dans la main principale. Quand vous cassez un bloc, l'outil le plus efficace est utilisé automatiquement\u00a0: cassez les blocs comme d'habitude."
+    }
+  ],
+  "image": {
+    "file": "tconstruct:textures/gui/book/offhand.png",
+    "width": 150,
+    "height": 75
+  }
+}

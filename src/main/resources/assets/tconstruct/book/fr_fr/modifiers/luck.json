@@ -1,0 +1,25 @@
+{
+  "modifier": "luck",
+  "text": [
+    {
+      "text": "Du lapis-lazuli incrusté sur un outil est un présent aux dieux de la chance, qui le béniront de fortune et de butin."
+    },
+    {
+      "text": "\n"
+    },
+    {
+      "text": "À poser sur le projectile pour les armes à distance."
+    }
+  ],
+  "effects": [
+    "Ajoute Fortune ou Butin",
+    "Utiliser l'outil a une chance d'augmenter la chance",
+    "Ajouter plus de lapis n'utilise qu'un seul modificateur",
+    "Incompatible avec Toucher de soie"
+  ],
+  "demoTool": [
+    "tconstruct:pickaxe",
+    "tconstruct:broadsword",
+    "tconstruct:arrow"
+  ]
+}

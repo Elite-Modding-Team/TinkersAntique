@@ -1,0 +1,21 @@
+{
+  "tool": "excavator",
+  "text": [
+    {
+      "text": "L'Excavateur est un large outil pour creuser. Il récolte la terre et la neige sur une large zone."
+    },
+    {
+      "text": "\n"
+    },
+    {
+      "text": "Pour quand vous avez beaucoup de tombes à creuser."
+    }
+  ],
+  "properties": [
+    "Nécessite une forge d'outils",
+    "Outil de minage avancé",
+    "Minage de zone 3x3",
+    "Efficace sur la terre, le sable et le gravier",
+    "Peut créer des chemins"
+  ]
+}

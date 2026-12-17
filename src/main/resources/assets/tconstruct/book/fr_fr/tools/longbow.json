@@ -1,0 +1,20 @@
+{
+  "tool": "longbow",
+  "text": [
+    {
+      "text": "L'Arc long est l'arme idéale pour tuer à distance. Il tire lentement, mais frappe fort."
+    },
+    {
+      "text": "\n"
+    },
+    {
+      "text": "Parfait pour exploiter un avantage de position\u00a0: il suffit de réussir son tir."
+    }
+  ],
+  "properties": [
+    "Nécessite une forge d'outils",
+    "Utilise les flèches de Tinker",
+    "Lent, mais frappe fort",
+    "Peut utiliser des flèches ordinaires, moins efficaces"
+  ]
+}

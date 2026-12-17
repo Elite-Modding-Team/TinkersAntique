@@ -1,0 +1,15 @@
+{
+  "tool": "shuriken",
+  "text": [
+    {
+      "text": "Les Shurikens sont des armes de lancer à courte portée, lancées instantanément. Ils peuvent aussi être utilisés depuis la main secondaire et offrent beaucoup de contrôle grâce à leur vitesse."
+    }
+  ],
+  "properties": [
+    "Nécessite une forge d'outils",
+    "Arme à distance rapide",
+    "Mortel",
+    "Ninja",
+    "Peut être lancé depuis la main secondaire"
+  ]
+}

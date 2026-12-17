@@ -1,0 +1,17 @@
+{
+  "modifier": "glowing",
+  "text": [
+    {
+      "text": "Un peu de pierre lumineuse et un œil d'Ender magique. De toute évidence, il surveille le niveau de lumière."
+    }
+  ],
+  "effects": [
+    "Place une source de lumière quand il fait sombre",
+    "Coûte de la durabilité"
+  ],
+  "demoTool": [
+    "tconstruct:pickaxe",
+    "tconstruct:hammer",
+    "tconstruct:broadsword"
+  ]
+}

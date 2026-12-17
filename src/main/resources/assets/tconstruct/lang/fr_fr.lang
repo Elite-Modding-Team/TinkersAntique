@@ -1,16 +1,17 @@
 ################
-#    Blocs     #
+#    Blocks    #
 ################
 
 tile.tconstruct.tooltables.craftingstation.name=Table d'artisanat
 tile.tconstruct.tooltables.stenciltable.name=Table à pochoirs
 tile.tconstruct.tooltables.partbuilder.name=Table de construction
-tile.tconstruct.tooltables.toolstation.name=Établi en bois
+tile.tconstruct.tooltables.toolstation.name=Station d'outils
 tile.tconstruct.tooltables.patternchest.name=Coffre à pochoirs
-tile.tconstruct.tooltables.patternchest.tooltip=Coffre pouvant contenir les pochoirs servant à mouler des pièces détachées.
+tile.tconstruct.tooltables.castchest.name=Coffre à moules
+tile.tconstruct.tooltables.patternchest.tooltip=Peut contenir des pochoirs ou des moules.
 tile.tconstruct.tooltables.partchest.name=Coffre à pièces détachées
 tile.tconstruct.tooltables.partchest.tooltip=Coffre pouvant contenir les pièces détachées servant à assembler des objets.
-tile.tconstruct.toolforge.name=Établi en métal
+tile.tconstruct.toolforge.name=Forge d'outils
 
 tile.tconstruct.soil.grout.name=Mastic
 tile.tconstruct.soil.grout.tooltip=Je suis "Grout" !
@@ -20,26 +21,38 @@ tile.tconstruct.soil.slimy_mud_blue.name=Boue gluante bleue
 tile.tconstruct.soil.slimy_mud_blue.tooltip=Ralentit, mais permet de sauter toujours plus haut.
 tile.tconstruct.soil.slimy_mud_magma.name=Boue gluante de magma
 tile.tconstruct.soil.slimy_mud_magma.tooltip=Ralentit, mais permet de sauter toujours plus haut.
-tile.tconstruct.soil.graveyard.name=Terre de cimetière 
+tile.tconstruct.soil.graveyard.name=Terre de cimetière
 tile.tconstruct.soil.graveyard.tooltip=Soigne les morts-vivants.
 tile.tconstruct.soil.consecrated.name=Terre sacrée
 tile.tconstruct.soil.consecrated.tooltip=Blesse les morts-vivants.
 
-tile.tconstruct.deco_ground.mudbrick.name=Brique de boue
+tile.tconstruct.deco_ground.mudbrick.name=Briques de boue
 tile.tconstruct.deco_ground_slab.mudbrick.name=Dalle en briques de boue
 tile.tconstruct.mudbrick_stairs.name=Escaliers en briques de boue
+
+tile.tconstruct.common_ore.copper.name=Minerai de cuivre
+tile.tconstruct.common_ore.tin.name=Minerai d'étain
+tile.tconstruct.common_ore.aluminum.name=Minerai d'aluminium
 
 tile.tconstruct.ore.cobalt.name=Minerai de cobalt
 tile.tconstruct.ore.ardite.name=Minerai d'ardite
 
-tile.tconstruct.metal.tooltip=Peut être utilisé comme base de balise
+tile.tconstruct.common_metal.tooltip=Peut être utilisé comme base de balise.
+tile.tconstruct.common_metal.copper.name=Bloc de cuivre
+tile.tconstruct.common_metal.tin.name=Bloc d'étain
+tile.tconstruct.common_metal.aluminum.name=Bloc d'aluminium
+tile.tconstruct.common_metal.bronze.name=Bloc de bronze
+tile.tconstruct.common_metal.steel.name=Bloc d'acier
+
+tile.tconstruct.metal.tooltip=Peut être utilisé comme base de balise.
 tile.tconstruct.metal.cobalt.name=Bloc de cobalt
 tile.tconstruct.metal.ardite.name=Bloc d'ardite
 tile.tconstruct.metal.manyullyn.name=Bloc de manyullyn
 tile.tconstruct.metal.knightslime.name=Bloc de knightslime
-tile.tconstruct.metal.pigiron.name=Bloc de fonte
+tile.tconstruct.metal.pigiron.name=Bloc de porcifer
 tile.tconstruct.metal.alubrass.name=Bloc de laiton d'aluminium
 tile.tconstruct.metal.silky_jewel.name=Bloc de bijou soyeux
+tile.tconstruct.metal.alumite.name=Bloc d'alumite
 
 tile.tconstruct.firewood.lavawood.name=Bois de lave
 tile.tconstruct.firewood.firewood.name=Bois de chauffage
@@ -71,6 +84,7 @@ tile.tconstruct.slime.blue.name=Bloc de slime bleu
 tile.tconstruct.slime.purple.name=Bloc de slime violet
 tile.tconstruct.slime.blood.name=Bloc de slime de sang
 tile.tconstruct.slime.magma.name=Bloc de slime de magma
+tile.tconstruct.slime.pink.name=Bloc de slime rose
 tile.tconstruct.slime.tooltip=Fonctionne avec des pistons !
 
 tile.tconstruct.slime_congealed.green.name=Bloc de slime vert coagulé
@@ -78,6 +92,7 @@ tile.tconstruct.slime_congealed.blue.name=Bloc de slime bleu coagulé
 tile.tconstruct.slime_congealed.purple.name=Bloc de slime violet coagulé
 tile.tconstruct.slime_congealed.blood.name=Bloc de slime de sang coagulé
 tile.tconstruct.slime_congealed.magma.name=Bloc de slime de magma coagulé
+tile.tconstruct.slime_congealed.pink.name=Bloc de slime rose coagulé
 tile.tconstruct.slime_congealed.tooltip=Vous permet de sauter vraiment haut.
 
 tile.tconstruct.slime_dirt.green.name=Terre de slime vert
@@ -114,63 +129,65 @@ tile.tconstruct.slime_vine_purple.name=Liane en slime violet
 tile.tconstruct.slime_vine_purple_mid.name=Liane en slime violet
 tile.tconstruct.slime_vine_purple_end.name=Liane en slime violet
 
-tile.tconstruct.seared.stone.name=Roche sombre
-tile.tconstruct.seared.cobble.name=Pierre sombre
-tile.tconstruct.seared.paver.name=Pavé sombre
-tile.tconstruct.seared.brick.name=Brique sombre
-tile.tconstruct.seared.brick_cracked.name=Dalle en briques sombres craquelées
-tile.tconstruct.seared.brick_fancy.name=Dalle en briques sombres de qualité supérieure
-tile.tconstruct.seared.brick_square.name=Dalle en briques sombres à motifs carrés
-tile.tconstruct.seared.brick_triangle.name=Dalle en briques sombres à motifs triangulaires
-tile.tconstruct.seared.brick_small.name=Bloc de petites briques sombres
-tile.tconstruct.seared.road.name=Bloc de rue sombre
-tile.tconstruct.seared.tile.name=Carreau sombre
-tile.tconstruct.seared.creeper.name=Dalle sombre à motifs de visage de Creeper
+tile.tconstruct.seared.stone.name=Roche calcinée
+tile.tconstruct.seared.cobble.name=Pierre calcinée
+tile.tconstruct.seared.paver.name=Pavé calciné
+tile.tconstruct.seared.brick.name=Briques calcinées
+tile.tconstruct.seared.brick_cracked.name=Briques calcinées craquelées
+tile.tconstruct.seared.brick_fancy.name=Briques calcinées de qualité supérieure
+tile.tconstruct.seared.brick_square.name=Briques calcinées à motifs carrés
+tile.tconstruct.seared.brick_triangle.name=Briques calcinées à motifs triangulaires
+tile.tconstruct.seared.brick_small.name=Petites briques calcinées
+tile.tconstruct.seared.road.name=Bloc de rue calciné
+tile.tconstruct.seared.tile.name=Carreaux calcinés
+tile.tconstruct.seared.creeper.name=Briques calcinées à motifs de visage de Creeper
 tile.tconstruct.seared.tooltip=Élément de la fonderie. Utilisable pour la décoration.
 
-tile.tconstruct.seared_slab.stone.name=Dalle en roche sombre
-tile.tconstruct.seared_slab.cobble.name=Dalle en pierre sombre
-tile.tconstruct.seared_slab.paver.name=Dalle en pavés sombres
-tile.tconstruct.seared_slab.brick.name=Dalle en briques sombres
-tile.tconstruct.seared_slab.brick_cracked.name=Dalle en briques sombres craquelées
-tile.tconstruct.seared_slab.brick_fancy.name=Dalle en briques sombres de qualité supérieure
-tile.tconstruct.seared_slab.brick_square.name=Dalle en briques sombres à motifs carrés
-tile.tconstruct.seared_slab.road.name=Pavé de rue sombre
-tile.tconstruct.seared_slab2.creeper.name=Dalle en briques sombres à motifs de visage de Creeper
-tile.tconstruct.seared_slab2.brick_triangle.name=Dalle en briques sombres à motifs triangulaires
-tile.tconstruct.seared_slab2.brick_small.name=Dalle en petites briques sombres
-tile.tconstruct.seared_slab2.tile.name=Dalle à carreaux sombre
+tile.tconstruct.seared_slab.stone.name=Dalle en roche calcinée
+tile.tconstruct.seared_slab.cobble.name=Dalle en pierre calcinée
+tile.tconstruct.seared_slab.paver.name=Dalle en pavés calcinés
+tile.tconstruct.seared_slab.brick.name=Dalle en briques calcinées
+tile.tconstruct.seared_slab.brick_cracked.name=Dalle en briques calcinées craquelées
+tile.tconstruct.seared_slab.brick_fancy.name=Dalle en briques calcinées de qualité supérieure
+tile.tconstruct.seared_slab.brick_square.name=Dalle en briques calcinées à motifs carrés
+tile.tconstruct.seared_slab.road.name=Dalle de rue calcinée
+tile.tconstruct.seared_slab2.creeper.name=Dalle en briques calcinées à motifs de visage de Creeper
+tile.tconstruct.seared_slab2.brick_triangle.name=Dalle en briques calcinées à motifs triangulaires
+tile.tconstruct.seared_slab2.brick_small.name=Dalle en petites briques calcinées
+tile.tconstruct.seared_slab2.tile.name=Dalle à carreaux calcinés
 
-tile.tconstruct.seared_stairs_stone.name=Escaliers en roche sombre
-tile.tconstruct.seared_stairs_cobble.name=Escaliers en pierre sombre
-tile.tconstruct.seared_stairs_paver.name=Escaliers en pavés sombres
-tile.tconstruct.seared_stairs_brick.name=Escaliers en briques sombres
-tile.tconstruct.seared_stairs_brick_cracked.name=Escaliers en briques sombres craquelées
-tile.tconstruct.seared_stairs_brick_fancy.name=Escaliers en briques sombres de qualité supérieure
-tile.tconstruct.seared_stairs_brick_square.name=Escaliers en briques sombres à motifs carrés
-tile.tconstruct.seared_stairs_brick_triangle.name=Escaliers en briques sombres à motifs triangulaires
-tile.tconstruct.seared_stairs_brick_small.name=Escaliers en petites briques sombres
-tile.tconstruct.seared_stairs_road.name=Escaliers en pavés de rue sombres
-tile.tconstruct.seared_stairs_tile.name=Escaliers en dalles à carreaux sombres
-tile.tconstruct.seared_stairs_creeper.name=Escaliers en dalles de briques sombres à motifs de visage de Creeper
+tile.tconstruct.seared_stairs_stone.name=Escaliers en roche calcinée
+tile.tconstruct.seared_stairs_cobble.name=Escaliers en pierre calcinée
+tile.tconstruct.seared_stairs_paver.name=Escaliers en pavés calcinés
+tile.tconstruct.seared_stairs_brick.name=Escaliers en briques calcinées
+tile.tconstruct.seared_stairs_brick_cracked.name=Escaliers en briques calcinées craquelées
+tile.tconstruct.seared_stairs_brick_fancy.name=Escaliers en briques calcinées de qualité supérieure
+tile.tconstruct.seared_stairs_brick_square.name=Escaliers en briques calcinées à motifs carrés
+tile.tconstruct.seared_stairs_brick_triangle.name=Escaliers en briques calcinées à motifs triangulaires
+tile.tconstruct.seared_stairs_brick_small.name=Escaliers en petites briques calcinées
+tile.tconstruct.seared_stairs_road.name=Escaliers en pavés de rue calcinés
+tile.tconstruct.seared_stairs_tile.name=Escaliers en dalles à carreaux calcinés
+tile.tconstruct.seared_stairs_creeper.name=Escaliers en dalles de briques calcinées à motifs de visage de Creeper
 
 tile.tconstruct.smeltery_controller.name=Contrôleur de la fonderie
 tile.tconstruct.smeltery_controller.tooltip=Cerveau de la fonderie : permet d'ajouter les matières à faire fondre.\nPermet également de sélectionner le liquide à faire couler par le drain.
 tile.tconstruct.smeltery_io.drain.name=Drain de la fonderie
-tile.tconstruct.smeltery_io.drain.tooltip=La liquide s'écoule de l'intérieur vers l'extérieur de la fonderie via le drain.
+tile.tconstruct.smeltery_io.drain.tooltip=Entrée et sortie de liquides de la fonderie et du réservoir de Tinker.
 tile.tconstruct.casting.table.name=Table de fonte
 tile.tconstruct.casting.basin.name=Bassin de fonte
 tile.tconstruct.casting.tooltip=Réceptacle permettant de donner forme aux métaux fondus dans la fonderie.
 tile.tconstruct.faucet.name=Robinet
-tile.tconstruct.faucet.tooltip=Draine les liquides des fonderies et d'autres choses.
+tile.tconstruct.faucet.tooltip=Vide les liquides des fonderies et des réservoirs.
 tile.tconstruct.channel.name=Conduit de moulage
 tile.tconstruct.channel.tooltip=Rempli grâce à des robinets pour déplacer des liquides pour les mouler.
-tile.tconstruct.seared_tank.tank.name=Réservoir sombre
-tile.tconstruct.seared_tank.gauge.name=Jauge sombre
-tile.tconstruct.seared_tank.window.name=Fenêtre sombre
-tile.tconstruct.seared_tank.tooltip=Coeur de la fonderie.\nRetient les liquides même s'il est cassé.
-tile.tconstruct.seared_glass.glass.name=Verre sombre
+tile.tconstruct.seared_tank.tank.name=Réservoir calciné
+tile.tconstruct.seared_tank.gauge.name=Jauge calcinée
+tile.tconstruct.seared_tank.window.name=Fenêtre calcinée
+tile.tconstruct.seared_tank.tooltip=Cœur de la fonderie.\nRetient les liquides même s'il est cassé.
+tile.tconstruct.seared_glass.glass.name=Verre calciné
 tile.tconstruct.seared_glass.glass.tooltip=Élément de la fonderie. Utilisable pour la décoration.\nNe retient pas les liquides.
+tile.tconstruct.seared_ladder.ladder.name=Échelle calcinée
+tile.tconstruct.seared_ladder.ladder.tooltip=Bloc de fonderie sur lequel on peut grimper.
 
 tile.tconstruct.seared_furnace_controller.name=Contrôleur du four
 tile.tconstruct.tinker_tank_controller.name=Contrôleur du réservoir
@@ -179,7 +196,7 @@ tile.tconstruct.stone_torch.name=Torche de pierre
 tile.tconstruct.stone_ladder.name=Échelle de pierre
 tile.tconstruct.wood_rail.name=Rail de bois
 tile.tconstruct.wood_rail_trapdoor.name=Rail de bois avec une trappe
-tile.tconstruct.wood_rail_trapdoor.tooltip=Les wagonnets à entonnoir peuvent être placés dans le bloc en dessous
+tile.tconstruct.wood_rail_trapdoor.tooltip=Les wagonnets à entonnoir peuvent vider leur contenu dans le bloc situé en dessous.
 tile.tconstruct.wooden_hopper.name=Entonnoir en bois
 item.tconstruct.wooden_hopper.tooltip=Plus lent, variante moins coûteuse de l'entonnoir classique.
 tile.tconstruct.punji.name=Pointe en canne à sucre
@@ -195,6 +212,7 @@ tile.tconstruct.slime_channel.blue.name=Conduit de slime bleu
 tile.tconstruct.slime_channel.purple.name=Conduit de slime violet
 tile.tconstruct.slime_channel.magma.name=Conduit de slime de magma
 tile.tconstruct.slime_channel.blood.name=Conduit de sang
+tile.tconstruct.slime_channel.pink.name=Conduit de slime rose
 tile.tconstruct.slime_channel.tooltip=S'écoule comme de l'eau, a la texture de la gélatine.
 
 tile.tconstruct.dried_clay.clay.name=Argile séchée
@@ -206,13 +224,13 @@ tile.tconstruct.dried_brick_stairs.name=Escaliers en briques d'argile séchée
 
 tile.tconstruct.brownstone.smooth.name=Grès rouge lisse
 tile.tconstruct.brownstone.rough.name=Grès rouge rugueux
-tile.tconstruct.brownstone.paver.name=Pavé de grès rouge 
+tile.tconstruct.brownstone.paver.name=Pavé de grès rouge
 tile.tconstruct.brownstone.brick.name=Bloc de briques en grès rouge
-tile.tconstruct.brownstone.brick_cracked.name=Bloc de grès rouge craquelée
+tile.tconstruct.brownstone.brick_cracked.name=Bloc de grès rouge craquelé
 tile.tconstruct.brownstone.brick_fancy.name=Bloc de grès rouge de qualité supérieure
 tile.tconstruct.brownstone.brick_square.name=Bloc de grès rouge à motifs carrés
 tile.tconstruct.brownstone.brick_triangle.name=Bloc de grès rouge à motifs triangulaires
-tile.tconstruct.brownstone.brick_small.name=Bloc de petites briques de grès rouge 
+tile.tconstruct.brownstone.brick_small.name=Bloc de petites briques de grès rouge
 tile.tconstruct.brownstone.road.name=Pavé de rue en grès rouge
 tile.tconstruct.brownstone.tile.name=Carreau de grès rouge
 tile.tconstruct.brownstone.creeper.name=Bloc de grès rouge à motifs de visage de Creeper
@@ -220,12 +238,12 @@ tile.tconstruct.brownstone.tooltip=Vous vous déplacez un peu plus vite sur le g
 
 tile.tconstruct.brownstone_slab.smooth.name=Dalle en grès rouge lisse
 tile.tconstruct.brownstone_slab.rough.name=Dalle en grès rouge rugueux
-tile.tconstruct.brownstone_slab.paver.name=Dalle en trottoir de grès rouge 
+tile.tconstruct.brownstone_slab.paver.name=Dalle en pavés de grès rouge
 tile.tconstruct.brownstone_slab.brick.name=Dalle en briques de grès rouge
 tile.tconstruct.brownstone_slab.brick_cracked.name=Dalle en briques de grès rouge craquelé
 tile.tconstruct.brownstone_slab.brick_fancy.name=Dalle en briques de grès rouge de qualité supérieure
 tile.tconstruct.brownstone_slab.brick_square.name=Dalle en briques de grès rouge à motifs carrés
-tile.tconstruct.brownstone_slab.road.name=Pavé de rue en grès rouge
+tile.tconstruct.brownstone_slab.road.name=Dalle de rue en grès rouge
 tile.tconstruct.brownstone_slab2.creeper.name=Dalle en grès rouge à motifs de visage de Creeper
 tile.tconstruct.brownstone_slab2.brick_triangle.name=Dalle en briques de grès rouge à motifs triangulaires
 tile.tconstruct.brownstone_slab2.brick_small.name=Dalle en petites briques de grès rouge
@@ -233,19 +251,19 @@ tile.tconstruct.brownstone_slab2.tile.name=Dalle en carreau de grès rouge
 
 tile.tconstruct.brownstone_stairs_smooth.name=Escaliers en grès rouge lisse
 tile.tconstruct.brownstone_stairs_rough.name=Escaliers en grès rouge rugueux
-tile.tconstruct.brownstone_stairs_paver.name=Escaliers en trottoir de grès rouge 
+tile.tconstruct.brownstone_stairs_paver.name=Escaliers en pavés de grès rouge
 tile.tconstruct.brownstone_stairs_brick.name=Escaliers en briques de grès rouge
 tile.tconstruct.brownstone_stairs_brick_cracked.name=Escaliers en briques de grès rouge craquelées
 tile.tconstruct.brownstone_stairs_brick_fancy.name=Escaliers en briques de grès rouge de qualité supérieure
 tile.tconstruct.brownstone_stairs_brick_square.name=Escaliers en briques de grès rouge à motifs carrés
 tile.tconstruct.brownstone_stairs_brick_triangle.name=Escaliers en briques de grès rouge à motifs triangulaires
 tile.tconstruct.brownstone_stairs_brick_small.name=Escaliers en petites briques de grès rouge
-tile.tconstruct.brownstone_stairs_road.name=Escaliers pavés de rue en grès rouge
+tile.tconstruct.brownstone_stairs_road.name=Escaliers en pavés de rue en grès rouge
 tile.tconstruct.brownstone_stairs_tile.name=Escaliers en carreaux de grès rouge
 tile.tconstruct.brownstone_stairs_creeper.name=Escaliers de grès rouge à motifs de visage de Creeper
 
 ################
-#    Objets    #
+#    Items     #
 ################
 
 # General Items
@@ -257,8 +275,10 @@ item.tconstruct.edible.slimeball_blue.name=Boule de slime bleu
 item.tconstruct.edible.slimeball_purple.name=Boule de slime violet
 item.tconstruct.edible.slimeball_blood.name=Boule de slime de sang
 item.tconstruct.edible.slimeball_magma.name=Boule de slime de magma
-item.tconstruct.edible.jerky_beef.name=Boeuf séché
+item.tconstruct.edible.slimeball_pink.name=Boule de slime rose
+item.tconstruct.edible.jerky_beef.name=Bœuf séché
 item.tconstruct.edible.jerky_chicken.name=Poulet séché
+item.tconstruct.edible.jerky_chicken.tooltip=À ne pas confondre avec le jockey de poulet !
 item.tconstruct.edible.jerky_pork.name=Bacon séché
 item.tconstruct.edible.jerky_mutton.name=Mouton séché
 item.tconstruct.edible.jerky_rabbit.name=Lapin séché
@@ -267,18 +287,18 @@ item.tconstruct.edible.jerky_salmon.name=Saumon séché
 item.tconstruct.edible.jerky_clownfish.name=Poisson-clown séché
 item.tconstruct.edible.jerky_pufferfish.name=Tétraodon séché
 item.tconstruct.edible.jerky_monster.name=Monstre séché
-item.tconstruct.edible.slimedrop_green.name=Gouette de slime vert coagulé
-item.tconstruct.edible.slimedrop_blue.name=Gouette de slime bleu coagulé
-item.tconstruct.edible.slimedrop_purple.name=Gouette de slime violet coagulé
-item.tconstruct.edible.slimedrop_blood.name=Gouette de slime de sang coagulé
-item.tconstruct.edible.slimedrop_magma.name=Gouette de slime de magma coagulé
+item.tconstruct.edible.slimedrop_green.name=Goutte de slime vert coagulé
+item.tconstruct.edible.slimedrop_blue.name=Goutte de slime bleu coagulé
+item.tconstruct.edible.slimedrop_purple.name=Goutte de slime violet coagulé
+item.tconstruct.edible.slimedrop_blood.name=Goutte de slime de sang coagulé
+item.tconstruct.edible.slimedrop_magma.name=Goutte de slime de magma coagulé
 
-item.tconstruct.materials.seared_brick.name=Brique sombre
+item.tconstruct.materials.seared_brick.name=Brique calcinée
 item.tconstruct.materials.mud_brick.name=Brique de boue
 item.tconstruct.materials.mud_brick.tooltip=Parpaing pour petit et grand.
 item.tconstruct.materials.dried_brick.name=Brique séchée
 item.tconstruct.materials.slimecrystal_green.name=Cristal de slime vert
-item.tconstruct.materials.slimecrystal_green.tooltip=Utilisé pour les outils.
+item.tconstruct.materials.slimecrystal_green.tooltip=Sert à fabriquer des outils en slime.
 item.tconstruct.materials.slimecrystal_blue.name=Cristal de slime bleu
 item.tconstruct.materials.slimecrystal_blue.tooltip=item.tconstruct.materials.slimecrystal_green.tooltip
 item.tconstruct.materials.slimecrystal_magma.name=Cristal de slime de magma
@@ -286,52 +306,75 @@ item.tconstruct.materials.slimecrystal_magma.tooltip=item.tconstruct.materials.s
 item.tconstruct.materials.expander_w.name=Extenseur (horizontal)
 item.tconstruct.materials.expander_w.tooltip=Ne manquez pas le jour des jambes !
 item.tconstruct.materials.expander_h.name=Extenseur (vertical)
-item.tconstruct.materials.expander_h.tooltip=Te fais-tu seulement soulever ?
+item.tconstruct.materials.expander_h.tooltip=Vous soulevez, au moins ?
+item.tconstruct.materials.lava_crystal.name=Cristal de lave
+item.tconstruct.materials.lava_crystal.tooltip=Modificateur d'auto-cuisson
 item.tconstruct.materials.reinforcement.name=Renforcement
 item.tconstruct.materials.reinforcement.tooltip=Modificateur renforcé
 item.tconstruct.materials.silky_cloth.name=Tissu soyeux
 item.tconstruct.materials.silky_jewel.name=Bijou soyeux
 item.tconstruct.materials.silky_jewel.tooltip=Modificateur de toucher de soie
 item.tconstruct.materials.necrotic_bone.name=Os nécrotique
-item.tconstruct.materials.necrotic_bone.tooltip=Modificateur nécrotique
-item.tconstruct.materials.moss.name=Balle de mousse
+item.tconstruct.materials.necrotic_bone.tooltip=Réputé pour sa capacité à voler la vie.
+item.tconstruct.materials.moss.name=Boule de mousse
 item.tconstruct.materials.moss.tooltip=Faites un clic droit sur une bibliothèque avec ceci\npour la transformer en Mousse de raccommodage.\n§oConsomme 10 niveaux
 item.tconstruct.materials.mending_moss.name=Mousse de raccommodage
 item.tconstruct.materials.mending_moss.tooltip=Modificateur de mousse de raccommodage
+item.tconstruct.materials.bloody_bone.name=Os sanglant
+item.tconstruct.materials.bloody_bone.tooltip=Du sang jusqu'à l'os !
+item.tconstruct.materials.venomous_bone.name=Os venimeux
+item.tconstruct.materials.venomous_bone.tooltip=Ou était-il toxique plutôt que venimeux ?
+item.tconstruct.materials.blazing_bone.name=Os ardent
+item.tconstruct.materials.blazing_bone.tooltip=Il est brûlant !
 item.tconstruct.materials.creative_modifier.name=Modificateur créatif
 item.tconstruct.materials.creative_modifier.tooltip=Ajoute un modificateur.
+
+item.tconstruct.common_ingots.copper.name=Lingot de cuivre
+item.tconstruct.common_ingots.tin.name=Lingot d'étain
+item.tconstruct.common_ingots.aluminum.name=Lingot d'aluminium
+item.tconstruct.common_ingots.bronze.name=Lingot de bronze
+item.tconstruct.common_ingots.steel.name=Lingot d'acier
+
+item.tconstruct.common_nuggets.copper.name=Pépite de cuivre
+item.tconstruct.common_nuggets.tin.name=Pépite d'étain
+item.tconstruct.common_nuggets.aluminum.name=Pépite d'aluminium
+item.tconstruct.common_nuggets.bronze.name=Pépite de bronze
+item.tconstruct.common_nuggets.steel.name=Pépite d'acier
 
 item.tconstruct.ingots.cobalt.name=Lingot de cobalt
 item.tconstruct.ingots.ardite.name=Lingot d'ardite
 item.tconstruct.ingots.manyullyn.name=Lingot de manyullyn
 item.tconstruct.ingots.knightslime.name=Lingot de knightslime
-item.tconstruct.ingots.knightslime.tooltip=Gluante et métallique tout en étant une pierre ? Fascinant!
-item.tconstruct.ingots.pigiron.name=Lingot de fonte
-item.tconstruct.ingots.pigiron.tooltip=Grouin grouin (car "pig-iron" en anglais) !
+item.tconstruct.ingots.knightslime.tooltip=Gluant, métallique et pourtant de la pierre ? Fascinant !
+item.tconstruct.ingots.pigiron.name=Lingot de porcifer
+item.tconstruct.ingots.pigiron.tooltip=Grouin grouin !
 item.tconstruct.ingots.alubrass.name=Lingot de laiton d'aluminium
+item.tconstruct.ingots.alumite.name=Lingot d'alumite
 
 item.tconstruct.nuggets.cobalt.name=Pépite de cobalt
 item.tconstruct.nuggets.ardite.name=Pépite d'ardite
 item.tconstruct.nuggets.manyullyn.name=Pépite de manyullyn
 item.tconstruct.nuggets.knightslime.name=Pépite de knightslime
-item.tconstruct.nuggets.pigiron.name=Pépite de fonte
+item.tconstruct.nuggets.pigiron.name=Pépite de porcifer
 item.tconstruct.nuggets.alubrass.name=Pépite de laiton d'aluminium
+item.tconstruct.nuggets.alumite.name=Pépite d'alumite
 
 item.tconstruct.pattern.blank=Pochoir vierge
-item.tconstruct.pattern.name=Pochoir en %s
+item.tconstruct.pattern.name=Pochoir à %s
 item.tconstruct.cast.blank=Moule vierge
-item.tconstruct.cast.name=Moule en %s
-item.tconstruct.clay_cast.name=Moule en %s d'argile
-item.tconstruct.cast_custom.ingot.name=Pochoir de lingot
-item.tconstruct.cast_custom.nugget.name=Pochoir de pépite
-item.tconstruct.cast_custom.gem.name=Pochoir de bijou
-item.tconstruct.cast_custom.plate.name=Pochoir de plaque
-item.tconstruct.cast_custom.gear.name=Pochoir de roue dentée
+item.tconstruct.cast.name=Moule à %s
+item.tconstruct.clay_cast.name=Moule en argile à %s
+item.tconstruct.cast_custom.ingot.name=Moule à lingot
+item.tconstruct.cast_custom.nugget.name=Moule à pépite
+item.tconstruct.cast_custom.gem.name=Moule à gemme
+item.tconstruct.cast_custom.plate.name=Moule à plaque
+item.tconstruct.cast_custom.gear.name=Moule à roue dentée
 
 item.tconstruct.sharpening_kit.name=Kit d'affûtage
 item.tconstruct.sharpening_kit.tooltip=À combiner avec un silex !\nModifie le niveau de minage de l'outil à celui du matériau.
 
 item.forge.bucketFilled.blood=Seau de sang
+item.forge.bucketFilled.venom=Seau de venin
 
 # Tools
 item.tconstruct.pickaxe.name=Pioche
@@ -406,24 +449,26 @@ item.tconstruct.arrow_head.name=Pointe de flèche
 item.tconstruct.arrow_shaft.name=Hampe de flèche
 item.tconstruct.fletching.name=Empennage
 
-item.tconstruct.bolt_core.name=Coeur de carreau
+item.tconstruct.bolt_core.name=Cœur de carreau
 
 # Material specific tools and toolparts
 # item.tconstruct.<tool>.<material>
-# item.tconstruct.pickaxe.wood=Pioche en bois
+# item.tconstruct.pickaxe.wood=Wooden Pickaxe
 
 # Gadgets
-item.tconstruct.slime_boots.green.name=Bottes en slime
-item.tconstruct.slime_boots.blue.name=Bottes en slime
-item.tconstruct.slime_boots.purple.name=Bottes en slime
-item.tconstruct.slime_boots.blood.name=Bottes en sang congelé
-item.tconstruct.slime_boots.magma.name=Bottes en slime
+item.tconstruct.slime_boots.green.name=Bottes en slime vert
+item.tconstruct.slime_boots.blue.name=Bottes en slime bleu
+item.tconstruct.slime_boots.purple.name=Bottes en slime violet
+item.tconstruct.slime_boots.blood.name=Bottes en sang coagulé
+item.tconstruct.slime_boots.magma.name=Bottes en slime de magma
+item.tconstruct.slime_boots.pink.name=Bottes en slime rose
 item.tconstruct.slime_boots.tooltip=Vous fait rebondir quand vous atterrissez.
-item.tconstruct.slimesling.green.name=Slimesling
-item.tconstruct.slimesling.blue.name=Slimesling
-item.tconstruct.slimesling.purple.name=Slimesling
-item.tconstruct.slimesling.blood.name=Bloodsling congelé
-item.tconstruct.slimesling.magma.name=Slimesling
+item.tconstruct.slimesling.green.name=Slimesling vert
+item.tconstruct.slimesling.blue.name=Slimesling bleu
+item.tconstruct.slimesling.purple.name=Slimesling violet
+item.tconstruct.slimesling.blood.name=Bloodsling coagulé
+item.tconstruct.slimesling.magma.name=Slimesling de magma
+item.tconstruct.slimesling.pink.name=Slimesling rose
 item.tconstruct.slimesling.tooltip=Chargez, visez bas, et propulsez-vous !\nUtilisez des bottes de slime si vous aimez la vie !
 item.tconstruct.piggybackpack.name=Sac à dos à cochon
 item.tconstruct.piggybackpack.tooltip=Faites un clic droit sur les créatures pour les ramasser.
@@ -440,63 +485,70 @@ item.tconstruct.fancy_frame.clear.name=Cadre transparent
 item.tconstruct.throwball.glow.name=Balle lumineuse
 item.tconstruct.throwball.glow.tooltip=Non comestible.
 item.tconstruct.throwball.efln.name=EFLN
-item.tconstruct.throwball.efln.tooltip=Explose ! À garder pour l'exploitation minière !
+item.tconstruct.throwball.efln.tooltip=Explose ! Sûre pour le minage.
 
-######################
-# Spaghetti de maman #
-######################
+###################
+# Mom's Spaghetti #
+###################
 
 item.tconstruct.moms_spaghetti.name=Spaghetti de maman
 item.tconstruct.moms_spaghetti.desc=Délicieux !
 item.tconstruct.moms_spaghetti.tooltip1=§oJe pense qu'elles sont bien... mais ce n'est pas pareil.\nElles ont incontestablement besoin d'un peu de sauce, mais elle doit être rouge.
-item.tconstruct.moms_spaghetti.tooltip2=§oIl manque quelque chose... on pourrait utiliser de la viande. Maman utilise touours TOUTE la viande.\nJe dois avoir au-moins 3 différentes sortes de viande.
-item.tconstruct.moms_spaghetti.tooltip3=§oJuste comme maman a l'habitude de les faire.
+item.tconstruct.moms_spaghetti.tooltip2=§oIl manque quelque chose... on pourrait utiliser de la viande. Maman utilisait toujours TOUTE la viande.\nJe dois avoir au moins trois sortes de viande différentes.
+item.tconstruct.moms_spaghetti.tooltip3=§oExactement comme maman les préparait.
 stat.spaghetti.uses.name=Noms
 stat.spaghetti.nourishment.name=Nourriture
 stat.spaghetti.saturation.name=Saturation
 modifier.spaghetti_sauce.name=avec de la sauce
 modifier.spaghetti_sauce.desc=§oAvec des betteraves par maman§r\nAugmente la saturation
 modifier.spaghetti_meat.name=avec de la viande
-modifier.spaghetti_meat.desc=§oToute la viande!§r\nAugmente la valeur nutritive
+modifier.spaghetti_meat.desc=§oToute la viande !§r\nAugmente la valeur nutritive
 
 item.tconstruct.spaghetti.hard.name=Bâtonnets de blé super durs
 item.tconstruct.spaghetti.hard.tooltip=Complètement immangeables tels quels.\nIls ont besoin d'être ramolis, même toute la sueur de votre front est insuffisante pour en venir à bout.\nIls doivent probablement tremper un bon moment dans de l'eau.
 item.tconstruct.spaghetti.soggy.name=Nouilles molles
-item.tconstruct.spaghetti.soggy.tooltip=Maintenant ils sont tout humides, même vos bras de spaghetti arrivent à les plier.\nSuspendons les et laissons les sécher.
+item.tconstruct.spaghetti.soggy.tooltip=Maintenant elles sont toutes humides, même vos bras de spaghetti arrivent à les plier.\nSuspendons-les et laissons-les sécher.
 item.tconstruct.spaghetti.cold.name=Nouilles froides séchées
-item.tconstruct.spaghetti.cold.tooltip=Bon, c'est meilleur, mais ils ont encore un goût dégeulasse.\nLes réchauffer devrait les rendre mangeables.\nElles devraient même être suffisamment bonnes pour vous remettre sur pied.
+item.tconstruct.spaghetti.cold.tooltip=Bon, c'est mieux, mais elles ont encore un goût dégeulasse.\nLes réchauffer devrait les rendre mangeables.\nElles devraient même être suffisamment bonnes pour vous remettre sur pied.
 
 #################
-#    Entités    #
+#   Entities    #
 #################
 
+entity.ItemFrame.name=Cadre
 entity.tconstruct.blueslime.name=Slime bleu
+entity.tconstruct.purpleslime.name=Slime écuyer
 
 #################
-#    Fluides    #
+#    Liquids    #
 #################
 
-fluid.tconstruct.stone.name=Roche sombre fondue
+fluid.tconstruct.stone.name=Roche calcinée fondue
 fluid.tconstruct.obsidian.name=Obsidienne fondue
-fluid.tconstruct.clay.name=Argile fondu
+fluid.tconstruct.clay.name=Argile fondue
 fluid.tconstruct.dirt.name=Terre fluide
+fluid.tconstruct.notmilk.name=Calcium
 fluid.tconstruct.iron.name=Fer fondu
 fluid.tconstruct.gold.name=Or fondu
-fluid.tconstruct.pigiron.name=Fonte fondue
+fluid.tconstruct.pigiron.name=Porcifer fondu
 fluid.tconstruct.cobalt.name=Cobalt fondu
 fluid.tconstruct.ardite.name=Ardite fondue
 fluid.tconstruct.manyullyn.name=Manyullyn fondu
 fluid.tconstruct.knightslime.name=Knightslime fondu
 fluid.tconstruct.emerald.name=Émeraude fondue
+fluid.tconstruct.diamond.name=Diamant fondu
 fluid.tconstruct.glass.name=Verre fondu
+fluid.tconstruct.venom.name=Venin
 fluid.tconstruct.blood.name=Sang
+fluid.tconstruct.blazing_blood.name=Sang ardent
 fluid.tconstruct.milk.name=Lait
+fluid.tconstruct.greenslime.name=Slime vert fluide
 fluid.tconstruct.blueslime.name=Slime bleu fluide
 fluid.tconstruct.purpleslime.name=Slime violet fluide
 fluid.tconstruct.brass.name=Laiton fondu
 fluid.tconstruct.copper.name=Cuivre fondu
 fluid.tconstruct.tin.name=Étain fondu
-fluid.tconstruct.bronze.name==Bronze fondu
+fluid.tconstruct.bronze.name=Bronze fondu
 fluid.tconstruct.zinc.name=Zinc fondu
 fluid.tconstruct.lead.name=Plomb fondu
 fluid.tconstruct.nickel.name=Nickel fondu
@@ -505,78 +557,124 @@ fluid.tconstruct.electrum.name=Électrum fondu
 fluid.tconstruct.steel.name=Acier fondu
 fluid.tconstruct.aluminum.name=Aluminium fondu
 fluid.tconstruct.alubrass.name=Laiton d'aluminium fondu
+fluid.tconstruct.alumite.name=Alumite fondue
 
 #################
 #    Potions    #
 #################
 
-potion.carry=Piggybacking
+potion.carry=Sur le dos
 
 #################
-#   Matériaux   #
+#   Materials   #
 #################
 # material.<identifier>.name
 # material.<identifier>.prefix
-# material.wood.prefix=%s en bois - Utilisé pour les objets tel que "Pioche en bois" si aucun nom particulier n'est donné
+# material.wood.prefix=Wooden %s - Used for stuff like "Wooden Pickaxe" if no specific name is given
 
 material.wood.name=Bois
-material.wood.prefix=%s de bois
+material.wood.prefix=%s en bois
 material.stone.name=Pierre
+material.stone.prefix=%s en pierre
 material.flint.name=Silex
+material.flint.prefix=%s en silex
 material.cactus.name=Cactus
+material.cactus.prefix=%s en cactus
 material.obsidian.name=Obsidienne
+material.obsidian.prefix=%s en obsidienne
 material.prismarine.name=Prismarine
+material.prismarine.prefix=%s en prismarine
 material.netherrack.name=Roche du Nether
+material.netherrack.prefix=%s en roche du Nether
 material.endstone.name=End
+material.endstone.prefix=%s de l'End
 material.bone.name=Os
+material.bone.prefix=%s en os
 material.paper.name=Papier
+material.paper.prefix=%s en papier
 material.sponge.name=Éponge
-material.firewood.name=Bois de lave
-material.slime.name=Slime
+material.sponge.prefix=%s en éponge
+material.firewood.name=Bois de chauffage
+material.firewood.prefix=%s en bois de chauffage
+material.slime.name=Slime vert
+material.slime.prefix=%s en slime vert
 material.blueslime.name=Slime bleu
-material.blueslime.prefix=%s de Slime bleu
+material.blueslime.prefix=%s en slime bleu
 material.knightslime.name=Knightslime
+material.knightslime.prefix=%s en knightslime
 material.magmaslime.name=Slime de magma
+material.magmaslime.prefix=%s en slime de magma
 material.ardite.name=Ardite
+material.ardite.prefix=%s en ardite
 material.cobalt.name=Cobalt
+material.cobalt.prefix=%s en cobalt
 material.manyullyn.name=Manyullyn
+material.manyullyn.prefix=%s en manyullyn
 material.iron.name=Fer
-material.pigiron.name=Fonte
+material.iron.prefix=%s en fer
+material.pigiron.name=Porcifer
+material.pigiron.prefix=%s en porcifer
 material.copper.name=Cuivre
+material.copper.prefix=%s en cuivre
 material.bronze.name=Bronze
+material.bronze.prefix=%s en bronze
 material.lead.name=Plomb
+material.lead.prefix=%s en plomb
 material.silver.name=Argent
+material.silver.prefix=%s en argent
 material.electrum.name=Électrum
+material.electrum.prefix=%s en électrum
 material.steel.name=Acier
+material.steel.prefix=%s en acier
+material.alubrass.name=Laiton d'aluminium
+material.alubrass.prefix=%s en laiton d'aluminium
+material.alumite.name=Alumite
+material.alumite.prefix=%s en alumite
+material.bloodbone.name=Os sanglant
+material.bloodbone.prefix=%s en os sanglant
 
 material.string.name=Ficelle
-material.vine.name=Vigne
-material.slimevine_blue.name=Vigne en slime bleu
-material.slimevine_orange.name=Vigne en slime orange
-material.slimevine_purple.name=Vigne en slime violet
+material.string.prefix=%s en ficelle
+material.vine.name=Lianes
+material.vine.prefix=%s en lianes
+material.slimevine_blue.name=Liane en slime bleu
+material.slimevine_blue.prefix=%s en liane de slime bleu
+material.slimevine_orange.name=Liane en slime de magma
+material.slimevine_orange.prefix=%s en liane de slime de magma
+material.slimevine_purple.name=Liane en slime violet
+material.slimevine_purple.prefix=%s en liane de slime violet
 
 material.blaze.name=Bâton de Blaze
+material.blaze.prefix=%s en bâton de Blaze
 material.reed.name=Roseaux
+material.reed.prefix=%s en roseaux
 material.ice.name=Glace
+material.ice.prefix=%s en glace
 material.endrod.name=Bâton de l'Ender
+material.endrod.prefix=%s en bâton de l'Ender
 
 material.feather.name=Plume
+material.feather.prefix=%s en plumes
 material.leaf.name=Feuille
-material.slimeleaf_blue.name=Feuille en Slime bleu
-material.slimeleaf_orange.name=Feuille en Slime orange
-material.slimeleaf_purple.name=Feuille en Slime violet
+material.leaf.prefix=%s en feuilles
+material.slimeleaf_blue.name=Feuille en slime bleu
+material.slimeleaf_blue.prefix=%s en feuilles de slime bleu
+material.slimeleaf_orange.name=Feuille en slime de magma
+material.slimeleaf_orange.prefix=%s en feuilles de slime de magma
+material.slimeleaf_purple.name=Feuille en slime violet
+material.slimeleaf_purple.prefix=%s en feuilles de slime violet
 
 #############
 #   Stats   #
 #############
 stat.head.name=Tête
 stat.head.durability.name=Durabilité
-stat.head.durability.desc=valeur de base pour les calculs de durabilité.\nC'est généralement une part importante de la durabilité globale de l'outil.
-stat.head.miningspeed.name=Vitesse de minage
+stat.head.durability.desc=Valeur de base pour les calculs de durabilité.\nC'est généralement une part importante de la durabilité globale de l'outil.
+stat.head.miningspeed.name=Vitesse
 stat.head.miningspeed.desc=Rapidité à laquelle va miner un outil si sa tête est faite de ce matériau.\nPeut être modifiée par les autres parties de l'outil.
-stat.head.harvestlevel.name=Niveau de minage
+stat.head.harvestlevel.name=Niveau
 stat.head.harvestlevel.desc=Indique le niveau de minage d'un outil dont la tête est faite de ce matériau.
-stat.head.attack.name=Points d'attaque
+stat.head.attack.name=Attaque
 stat.head.attack.desc=Valeur de base pour les calculs d'attaque.\nLe résultat final dépend du type d'outil et des autres pièces utilisées.
 
 stat.handle.name=Manche
@@ -594,11 +692,11 @@ stat.mattock.shovellevel.name=Niveau de pelle
 
 stat.bow.name=Arc
 stat.bow.drawspeed.name=Vitesse de tir
-stat.bow.drawspeed.desc=Rapidité à laquelle tire l'arc.
-stat.bow.range.name=Multiplicateur de portée
+stat.bow.drawspeed.desc=Rapidité à laquelle vous pouvez bander l'arc.
+stat.bow.range.name=Portée
 stat.bow.range.desc=Distance à laquelle le projectile peut être propulsé.
 stat.bow.damage.name=Bonus de dégâts
-stat.bow.damage.desc=Bonus de dégâts lorsqu'une cible est touchée.\nLa force la flèche.
+stat.bow.damage.desc=Bonus de dégâts lorsqu'une cible est touchée.\nLa force de la flèche.
 
 stat.bowstring.name=Corde d'arc
 stat.bowstring.modifier.name=Modificateur
@@ -606,15 +704,15 @@ stat.bowstring.modifier.desc=La durabilité sera multipliée par cette valeur.
 
 stat.shaft.name=Hampe de flèche
 stat.shaft.modifier.name=Modificateur
-stat.shaft.modifier.desc=Toute flèche a besoin d'une base convenable. Elle determinera la qualité finale.\nLe nombre total de munitions sera multiplié par cette valeur.
-stat.shaft.ammo.name=Munitions
-stat.shaft.ammo.desc=Combien de flèches pouvez-vous tirer de cela.\nCette quantité de munitions plates sera ajoutée.
+stat.shaft.modifier.desc=Chaque flèche a besoin d'une âme adaptée. Elle détermine sa durée de vie.\nLe nombre total de munitions de l'outil sera multiplié par cette valeur.
+stat.shaft.ammo.name=Munitions bonus
+stat.shaft.ammo.desc=Nombre de flèches que l'on peut en tirer.\nCe nombre fixe de munitions sera ajouté.
 
 stat.fletching.name=Empennage de flèche
 stat.fletching.accuracy.name=Précision
 stat.fletching.accuracy.desc=Détermine la qualité de la trajectoire obtenue en utilisant cet empennage.\nAffecte la précision globale des projectiles.
 stat.fletching.modifier.name=Modificateur
-stat.fletching.modifier.desc=Combien de flèches pouvez-vous fabriquer avec cela.\nLes munitions de projectiles seront multipliées par cela.
+stat.fletching.modifier.desc=Nombre de flèches que vous pouvez fabriquer avec cela.\nLes munitions du projectile seront multipliées par cette valeur.
 
 stat.projectile.name=Projectile
 stat.projectile.ammo.name=Munitions
@@ -623,47 +721,49 @@ stat.projectile.ammo.name=Munitions
 #   Traits   #
 ##############
 
-# Les traits sont également des modificateurs, ils utilisent le même préfixe, ils n'ont donc pas besoin d'être référencés en double.
+# traits are also modifiers, they use the same prefix so they don't have to be localized twice
 modifier.alien.name=Extraterrestre
 modifier.alien.desc=§oLes statistiques semblent incorrectes... §r\n..comme si elles changeaient ! Peut-être que le temps nous le dira ?
 modifier.aquadynamic.name=Hydrodynamique
-modifier.aquadynamic.desc=§oÇa devient humide ici !§r\nL'outil n'est pas affecté par l'eau et aime le soirées pluvieuses.
+modifier.aquadynamic.desc=§oÇa devient humide ici !§r\nL'outil n'est pas gêné par l'eau et aime les soirées pluvieuses.
 modifier.aridiculous.name=Aridicule
-modifier.aridiculous.desc=§oSe tourne vers la chaleur!§r\nL'outil marche mieux dans les environnements chauds.
+modifier.aridiculous.desc=§oMontez le chauffage !§r\nL'outil fonctionne mieux dans les environnements chauds.
 modifier.autosmelt.name=Auto-cuisson
-modifier.autosmelt.desc=§oUn fourneau dans un outi l!§r\nLes blocs sont récoltés fondus.
+modifier.autosmelt.desc=§oUn four dans un outil !§r\nLes blocs récoltés sont fondus.
 modifier.baconlicious.name=Baconlicieux
 modifier.baconlicious.desc=§oBACON !§r\nTaper les choses donne parfois du bacon.
 modifier.cheap.name=Bon marché
 modifier.cheap.desc=§oVous en aurez pour votre argent !§r\nAugmente la durabilité gagnée en réparant l'outil.
 modifier.cheapskate.name=Radin
-modifier.cheapskate.desc=§oInsolent !§r\nLe pierre c'est mauvais. Votre outil a moins de durabilité.
+modifier.cheapskate.desc=§oInsolent !§r\nLa pierre, c'est mauvais. Votre outil a moins de durabilité.
 modifier.coldblooded.name=Sans pitié
-modifier.coldblooded.desc=§oSauvage !§r\nFait plus des dégâts sur les cibles à santé pleine.
+modifier.coldblooded.desc=§oSauvage !§r\nInflige plus de dégâts aux cibles en pleine santé.
 modifier.crude.name=Brut
-modifier.crude.desc=§oLes armures c'est pour les lâches !§r\nFait plus des dégâts contres les cibles sans armure.
+modifier.crude.desc=§oLes armures, c'est pour les lâches !§r\nInflige des dégâts supplémentaires aux cibles sans armure.
 modifier.crude.extra=Vs sans armure : +%s
 modifier.crumbling.name=S'émiettant
-modifier.crumbling.desc=§oS'émietter et le grondement et le grondement.§r\nL'outil détruit plus rapidement les blocs mous qui ne requierent pas d'outil.
+modifier.crumbling.desc=§oÇa s'émiette, ça gronde...§r\nL'outil casse plus vite les blocs mous qui ne nécessitent pas d'outil.
 modifier.dense.name=Dense
-modifier.dense.desc=§oPlus... dur.§r\nVotre outil dur plus longtemps lorsqu'il a moins de durabilité.
+modifier.dense.desc=§oPlus... dur.§r\nVotre outil dure plus longtemps lorsqu'il a moins de durabilité.
+modifier.depthdigger.name=Fouilleur des profondeurs
+modifier.depthdigger.desc=§oL'ami du mineur !§r\nVotre outil mine plus vite plus vous creusez profondément.
 modifier.duritos.name=Duritae
-modifier.duritos.desc=§oN'a pas aussi bon goût qu'il en a l'air.§r\nVotre outil dur plus longtemps... la plupart du temps.
+modifier.duritos.desc=§oN'a pas aussi bon goût qu'il en a l'air.§r\nVotre outil dure plus longtemps... la plupart du temps.
 modifier.ecological.name=Écologique
-modifier.ecological.desc=§oForce verte !§r\nLes ressources renouvelables sont si bonnes qu'elles se régénérent elles-mêmes !
+modifier.ecological.desc=§oForce verte !§r\nLes ressources renouvelables sont si bonnes qu'elles se régénèrent d'elles-mêmes !
 modifier.enderference.name=Enderférence
-modifier.enderference.desc=§oAnti-téléportation !§r\nEmpêche l'Endermen de se téléporter pour un cours moment.
+modifier.enderference.desc=§oAnti-téléportation !§r\nEmpêche les Endermen de se téléporter pendant un court instant.
 modifier.established.name=Bien établi
-modifier.established.desc=§oBonus d'XP gratuit !§r\nVouz gagnez plus d'XP.
+modifier.established.desc=§oBonus d'XP gratuit !§r\nVous gagnez plus d'XP.
 modifier.flammable.name=Flammable
-modifier.flammable.desc=§oOn n'a jamais assez de feu !§r\nLe fait de bloquer arrête les dégâts de feu et enflamme l'agresseur.
+modifier.flammable.desc=§oOn n'a jamais assez de feu !§r\nBloquer annule les dégâts de feu et être touché enflamme l'attaquant.
 modifier.fractured.name=Fracturé
-modifier.fractured.desc=§oÇa fait ma l!§r\nLes dégâts de l'outil sont augmentés.
+modifier.fractured.desc=§oÇa fait mal !§r\nLes dégâts de l'outil sont augmentés.
 modifier.heavy.name=Lourd
-modifier.heavy.desc=§oEst-ce vous pouvez vous soulever ?§r\nEmpêche le recul.
+modifier.heavy.desc=§oVous soulevez, au moins ?§r\nEmpêche le recul.
 modifier.hellish.name=Infernal
-modifier.hellish.desc=§oD'enfer !§r\nFait des dégâts supplémentaires aux créatures Non-Nether.
-modifier.hellish.extra=Vs Non-Nether: +%s
+modifier.hellish.desc=§oD'enfer !§r\nInflige des dégâts supplémentaires aux créatures hors du Nether.
+modifier.hellish.extra=Vs hors Nether : +%s
 modifier.holy.name=Saint
 modifier.holy.desc=§oRadieux !§r\nFait des dégâts supplémentaires aux morts-vivants.
 modifier.holy.extra=modifier.smite.extra
@@ -671,20 +771,22 @@ modifier.insatiable.name=Insatiable
 modifier.insatiable.desc=§oDévorez !§r\nVous infligez de plus en plus de dégâts pendant le combat, mais en consommant de plus en plus de durabilité.
 modifier.jagged.name=Dentelé
 modifier.jagged.desc=§oUsure naturelle !§r\nLes dégâts augmentent lorsque la durabilité diminue.
-modifier.jagged.extra=Dommages dentelés : +%s
+modifier.jagged.extra=Dégâts dentelés : +%s
 modifier.lightweight.name=Léger
 modifier.lightweight.desc=§oRapide comme le vent !§r\nAugmente la vitesse globale de l'outil pour le minage et l'attaque.
 modifier.lightweight.extra=Bonus de vitesse : +%s
 modifier.magnetic.name=Magnétique
-modifier.magnetic.desc=§oComment il fonctionne ?!§r\nFrapper des choses attire les choses des environs ?!
+modifier.magnetic.desc=§oComment ça marche ?!§r\nFrapper des choses attire les choses des environs ?!
 modifier.momentum.name=Élan
-modifier.momentum.desc=§oPlus vite, continue !§r\nMiner augmente votre vitesse tant que cous continuez.
+modifier.momentum.desc=§oPlus vite, continuez !§r\nMiner augmente votre vitesse, tant que vous continuez.
 modifier.petramor.name=Petramor
-modifier.petramor.desc=§oTant des pierres, je dois toute la voir !§r\nL'outil aime les pierres, il veut littéralement les absorber (pour le durabilité).
+modifier.petramor.desc=§oTant de pierres, je dois toutes les voir !§r\nVotre outil adore la pierre, il veut littéralement l'absorber (pour la durabilité).
 modifier.poisonous.name=Empoisonné
 modifier.poisonous.desc=§oPas exactement sans-plomb !§r\nLes coups empoisonnent l'ennemi.
-modifier.prickly.name=Epineux
-modifier.prickly.desc=§oAïe !§r\nPersonne n'est à l'abris de ces épines, elles blessent toujours !
+modifier.prickly.name=Épineux
+modifier.prickly.desc=§oAïe !§r\nPersonne n'est à l'abri de ces épines, elles blessent toujours !
+modifier.raging.name=Enragé
+modifier.raging.desc=§oUne solution désespérée !§r\nVotre outil inflige plus de dégâts plus votre santé est basse.
 modifier.sharp.name=Tranchant
 modifier.sharp.desc=§oPeut même couper les mots !§r\nL'ennemi touché saigne pour un court moment.
 modifier.shocking.name=Électrisant
@@ -710,25 +812,27 @@ modifier.superheat.extra=Vs en feu : +%s
 modifier.unnatural.name=Anormal
 modifier.unnatural.desc=§oAbomination !§r\nPlus son niveau de minage est au-dessus de celui requis, plus l'outil mine vite.
 modifier.tasty.name=Savoureux
-modifier.tasty.desc=§oHumm Hum Humm§r\nCe outil sent si bon.. Vous feriez mieux de manger votre outil que de mourir de faim.
+modifier.tasty.desc=§oHumm Hum Humm§r\nÇa sent si bon... Vous préféreriez manger votre outil plutôt que mourir de faim.
 modifier.writable.name=Inscriptible
 modifier.writable.desc=§oIntellectuel !§r\nPlus de mots. Plus de modificateurs. C'est juste logique !
 
 modifier.breakable.name=Fragilité
-modifier.breakable.desc=§o"Haut" !§r\nLes projectiles ont 50% de chance de se briser à l'impact.
+modifier.breakable.desc=§oCe côté vers le haut !§r\nLes projectiles ont 50% de chances de se briser à l'impact.
 modifier.endspeed.name=Vitesse terminale
 modifier.endspeed.desc=§oVitesse quantique !§r\nLes projectiles atteignent instantanément leur cible.
-modifier.freezing.name=Gêle
+modifier.freezing.name=Gel
 modifier.freezing.desc=§oL'hiver vient§r\nLes cibles touchées sont de plus en plus ralenties.
 modifier.hovering.name=Planant
 modifier.hovering.desc=§oLibre comme le vent§r\nLes projectiles se déplacent plus lentement mais subissent moins la gravité.
 modifier.splitting.name=Séparation
-modifier.splitting.desc=§oDeux pour le prix d'une !§r\nL'accélération brutale de la flèche relachée peut la faire se séparer en dédoubler.
+modifier.splitting.desc=§oDeux pour le prix d'un !§r\nL'accélération brutale d'une flèche relâchée peut la faire se dédoubler.
 
 #################
-# Modificateurs #
+#   Modifiers   #
 #################
 
+modifier.mod_autosmelt.name=Auto-cuisson
+modifier.mod_autosmelt.desc=§oUn four dans un outil !§r\nLes blocs récoltés sont fondus.
 modifier.bane_of_arthopods.name=Fléau des arthropodes
 modifier.bane_of_arthopods.desc=§oAnti-araignée !§r\nInfligez plus de dégâts aux araignées.
 modifier.bane_of_arthopods.extra=Vs araignées : +%s
@@ -743,13 +847,15 @@ modifier.emerald.name=Émeraude
 modifier.emerald.desc=§oChic !§r\nDurabilité augmentée en fonction des caractéristiques de base !
 modifier.extratrait.name=Gaufrage
 modifier.extratrait.desc=§oComme de la magie, mais en mieux !§r\nGaufré avec le pouvoir de %s, obtenant certains de ses traits.
+modifier.extramodifier.name=Affection
+modifier.extramodifier.desc=§oExploré l'End avec passion !§r\nAffectionné d'une tête de Dragon Ender, ce qui offre un modificateur supplémentaire.
 modifier.fiery.name=Incandescent
 modifier.fiery.desc=§oSi chaud maintenant !§r\nAjoute des dégâts de feu, enflamme votre ennemi.
 modifier.fiery.extra=Dégâts de feu : +%s
 modifier.fiery.extra2=Durée de combustion : %ss
 modifier.fins.name=Fins
-modifier.fins.desc=§Quelque chose de louche...§r\nAjouter des ailerons à vos projectiles les fait voler normalement sous l'eau.
-modifier.fortify.name=Renforcé (%s)
+modifier.fins.desc=§oÇa sent le poisson...§r\nAjouter des ailerons à vos projectiles les fait voler normalement sous l'eau.
+modifier.fortify.name=Fortifié
 modifier.fortify.desc=§oPlus dur, meilleur, plus rapide, plus fort !§r\nNiveau de minage augmenté au même niveau que %s.
 modifier.glowing.name=Rayonnant
 modifier.glowing.desc=§oLumière vive§r\nLorsqu'il fait trop sombre, votre outil sacrifie une part de lui-même pour éclairer votre chemin.
@@ -764,13 +870,15 @@ modifier.haste.name4=Plus que beaucoup plus rapide
 modifier.haste.name5=Hyper rapide
 modifier.haste.desc=§oWeeeeeee !§r\nSous l'impulsion de la redstone, votre outil va de plus en plus vite lorsque vous l'utilisez.
 modifier.haste.extra=Bonus de rapidité : +%s
+modifier.incognito.name=Incognito
+modifier.incognito.desc=§oDélavé !§r\nCache les modificateurs pour un look épuré.
 modifier.knockback.name=Recul
-modifier.knockback.desc=§oHomerun !§r\nApprend aux choses à voler - par la manière cool.
+modifier.knockback.desc=§oHome run !§r\nApprenez aux choses à voler, avec classe.
 modifier.luck.name=Chance
 modifier.luck.desc=§oBrillant !§r\nVous recevez toutes les jolies choses. Et en grande quantité.
 modifier.mending_moss.name=Mousse de raccommodage
 modifier.mending_moss.desc=§oIl est en vie !§r\nL'XP est stockée dans l'outil. Il sera lentement utilisé pour régénérer sa durabilité.
-modifier.mending_moss.extra=XP stocké : %d
+modifier.mending_moss.extra=XP stockée : %d
 modifier.necrotic.name=Nécrotique
 modifier.necrotic.desc=§oJe me sens tellement vivant !§r\nUne partie des dégâts faits aux ennemis régénère votre santé.
 modifier.necrotic.extra=Vol de vie : +%s
@@ -785,49 +893,49 @@ modifier.sharpness.name4=Plus que beaucoup plus tranchant
 modifier.sharpness.name5=Hyper tranchant
 modifier.sharpness.desc=§oOuch !§r\nSi aiguisé qu'on a mal rien qu'en regardant.
 modifier.shulking.name=Projetant
-modifier.shulking.desc=§oHaut haut et loin !§r\nToucher les ennemis les faits s'envoler au loin.
-modifier.shulking.extra=Durée de flottement: %ss
-modifier.silktouch.name=Touché de soie
+modifier.shulking.desc=§oHaut, haut et au loin !§r\nToucher les ennemis les fait s'envoler au loin.
+modifier.shulking.extra=Durée de flottement : %ss
+modifier.silktouch.name=Toucher de soie
 modifier.silktouch.desc=§oDoux comme la soie !§r\nLes blocs minés sont récupérés tels quels au lieu des objets habituels.
 modifier.smite.name=Châtiment
 modifier.smite.desc=§oPour la Justice !§r\nFait des dégâts supplémentaires aux morts-vivants.
 modifier.smite.extra=Vs morts-vivants : +%s
-modifier.soulbound.name=Lien sprirituel
+modifier.soulbound.name=Lien spirituel
 modifier.soulbound.desc=§oUn joyeux couple !§r\nVous aimez votre outil. Même la mort ne peut pas vous séparer.
 modifier.webbed.name=Englué
 modifier.webbed.desc=§oYuck !§r\nEmmêle l'ennemi dans une toile d'araignée, le ralentissant.
 
 #################
-# Infos outils  #
+#   Tool Info   #
 #################
 item.tconstruct.pickaxe.desc=La Pioche est un outil de minage précis. Elle est efficace sur la pierre et les minerais.\nElle brise les blocs, OK ?
 item.tconstruct.shovel.desc=La Pelle creuse la terre. Elle est efficace sur la terre, le sable, le gravier et la neige.\nFaites juste attention à ne pas creuser votre tombe !
-item.tconstruct.hatchet.desc=La Hachette coupe le bois et les feuilles en moins de deux. Elle fait également une arme passable.\nChop chop !
-item.tconstruct.mattock.desc=La Bêche-binette-hache est un outil d'agriculture polyvalent. Elle est efficace sur le bois, la terre et les plantes. Elle a également un peu de punch.\nClic-droit : bine le sol
-item.tconstruct.kama.desc=Le kama est un objet de moisson précis, fauchant les plantes et cisaillant les animaux.\nClic-droit : Récolter et replanter des graines
-item.tconstruct.broadsword.desc=L'Épée large est une arme universelle. Bloquer divise les dégâts par deux.\nFonctionne aussi contre les toiles d'araignées !
-item.tconstruct.longsword.desc=L'Épée longue est une arme offensive. Elle est souvent utilisée pour charger à pleine vitesse dans la bataille.\nClic-droit : Charger
-item.tconstruct.rapier.desc=La Rapièr est une arme spéciale comptant sur des coups rapides pour vaincre les ennemis.\nClic-droit : Faire marche arrière
+item.tconstruct.hatchet.desc=La Hachette coupe le bois et les feuilles en moins de deux. Elle fait également une arme passable.\nHop, hop !
+item.tconstruct.mattock.desc=La Bêche-binette-hache est un outil polyvalent de précision. Elle est efficace sur le bois, la terre et les plantes. Elle crée aussi des chemins comme les pelles et frappe assez fort.\nClic-droit : Créer un chemin
+item.tconstruct.kama.desc=Le Kama est un outil agricole polyvalent : il fauche les plantes, laboure la terre et tond les animaux.\nClic-droit : Biner le sol, récolter et replanter les cultures
+item.tconstruct.broadsword.desc=L'Épée large est une arme universelle. Ses attaques balayantes tiennent les hordes ennemies à distance.\nFonctionne aussi contre les toiles d'araignée !
+item.tconstruct.longsword.desc=L'Épée longue est une arme offensive. Elle est souvent utilisée pour charger à pleine vitesse dans la bataille.\nClic-droit : Fente
+item.tconstruct.rapier.desc=La Rapière est une arme spéciale qui compte sur des coups rapides pour vaincre les ennemis.\nClic-droit : Faire marche arrière
 item.tconstruct.frypan.desc=La Poêle est une arme lourde avec un effet de recul pour garder de la distance. Elle fait également BOING !\nClic-droit : Gros coup
-item.tconstruct.battlesign.desc=La Pancarte de guerre est l'ultime arme defensive. Una avancée dans la technologie des armes qui mériterait des minis zombies partout.\nBloquer réduit encore plus les dégâts et renvoie les projectiles.
+item.tconstruct.battlesign.desc=La Pancarte de guerre est l'ultime arme défensive. Une avancée technologique digne des zombies-cochons du monde entier.\nPeut servir de bouclier et renvoie les projectiles.
 item.tconstruct.hammer.desc=Le Marteau est un large outil de minage. Il récolte les blocs sur une large zone.\nÉgalement efficace contre les morts-vivants.
 item.tconstruct.lumberaxe.desc=La Hache lourde est un large outil de coupe. Elle peut faire tomber un arbre entier en un coup ou récolter le bois sur une large zone.\nBois !
 item.tconstruct.excavator.desc=L'Excavateur est un large outil pour creuser. Il creuse une large zone de sol et de neige.\nTerraformation !
-item.tconstruct.cleaver.desc=Le Couperet est une arme lourde offensive. Il donne de puissants coups, mais est difficile à manier.\nLe Couperet fait des dégâts élevés.\nDoucement, inblocable !
+item.tconstruct.cleaver.desc=Le Couperet est une arme offensive lourde. Il donne de puissants coups, mais est difficile à manier.\nLes couperets tirent parti de dégâts élevés.\nLent, nécessite deux mains !
 item.tconstruct.battleaxe.desc=La Hache de guerre est une arme lourde offensive éveillant le fou furieux. Elle peut venir à bout de petits arbres et envoyer valser les ennemis.\nClic-droit : Fureur
-item.tconstruct.scythe.desc=La Faux est un large outil de récolte. Elle est efficace sur les plantes et récolte la faune et la flore sur une large zone.\nApporte la mort à la fois aux cultures et aux ennemis.
-item.tconstruct.shuriken.desc=Le Shuriken est une  arme de lancer rapide à courte portée. Il est en grand nombre, mais fait de faibles dégâts.\nPeut être lancé depuis la deuxième main.
+item.tconstruct.scythe.desc=La Faux est un large outil de moisson qui fauche aussi bien les plantes que les ennemis.\nPossède une attaque de zone.\nClic-droit : Récolter et replanter les cultures
+item.tconstruct.shuriken.desc=Le Shuriken est une arme de lancer rapide à courte portée. Il se porte en grand nombre, mais inflige de faibles dégâts.\nPeut être lancé depuis la main secondaire.
 item.tconstruct.shortbow.desc=L'Arc court est une arme rapide et agile. Il permet des mouvements rapides et tire des flèches à une fréquence élevée.\nUtilise les flèches de Tinker.
 item.tconstruct.longbow.desc=L'Arc long est une arme puissante de longue portée. Il fait de gros dégâts mais est moins mobile que son petit frère.\nUtilise les flèches de Tinker.
-item.tconstruct.arrow.desc=Les Flèches sont les munitions utilisées par les arcs de Tinker. Un stack permet de nombreux tirs, et elles peuvent être modifiées comme n'importe quel outil.
+item.tconstruct.arrow.desc=Les Flèches sont les munitions utilisées par les arcs de Tinker. Une pile permet de nombreux tirs, et elles peuvent être modifiées comme n'importe quel outil.
 item.tconstruct.crossbow.desc=L'Arbalète est une arme lente mais puissante. Elle doit être rechargée préalablement en maintenant clic-droit, mais peut tirer à n'importe quel moment après cela.\nUtilise les carreaux de Tinker.
-item.tconstruct.bolt.desc=Les Carreaux sont les munitions utilisées par les arbalètes de Tinker. Un stack permet de nombreux tirs, et ils peuvent être modifiés comme n'importe quel outil.\nPénètre partiellement les armures.
+item.tconstruct.bolt.desc=Les Carreaux sont les munitions utilisées par les arbalètes de Tinker. Une pile permet de nombreux tirs, et ils peuvent être modifiés comme n'importe quel outil.\nPénètre partiellement les armures.
 
 
 ################
-#  Infobulles  #
+#   Tooltips   #
 ################
-tooltip.tool.modifiers=Modificateur
+tooltip.tool.modifiers=Modificateurs
 tooltip.tool.broken=Cassé
 tooltip.tool.empty=Vide
 tooltip.tool.holdShift=Maintenir §e§oShift§r§7 pour voir les caractéristiques
@@ -835,14 +943,14 @@ tooltip.tool.holdCtrl=Maintenir §e§bCtrl§r§7 pour plus d'informations
 
 tooltip.part.material_added_by=Matériau ajouté par %s
 tooltip.part.missing_material=Matériau manquant : %s
-tooltip.part.missing_stats=Le matériau ne remplit pas le pré-requis :\n%s
+tooltip.part.missing_stats=Il manque au matériau les statistiques requises :\n%s
 tooltip.part.missing_info=Information manquante
 
-tooltip.pattern.cost=Coût en materiau : %d
+tooltip.pattern.cost=Coût en matériau : %d
 
-tooltip.chest.has_items=Contient des objets
-tooltip.patternchest.holds_patterns=Contient le(s) pochoir(s) %d
-tooltip.patternchest.holds_casts=Contient le(s) moule(s) %d
+tooltip.chest.has_items=Contient %d objet(s)
+tooltip.patternchest.holds_patterns=Contient %d pochoir(s)
+tooltip.patternchest.holds_casts=Contient %d moule(s)
 
 tooltip.tank.fluid=%s
 tooltip.tank.amount=%d mb
@@ -853,9 +961,9 @@ tooltip.tank.holdShift=Maintenir §e§oShift§r§7 pour des seaux
 ##################
 # general strings used in GUIs, tooltips and other display stuff
 
-ui.mininglevel.stone=Roche
+ui.mininglevel.stone=Pierre
 ui.mininglevel.iron=Fer
-#ui.mininglevel.redstone=Redstone # remplacée par les diamants
+#ui.mininglevel.redstone=Redstone # replaced with diamond
 ui.mininglevel.diamond=Diamant
 ui.mininglevel.obsidian=Obsidienne
 ui.mininglevel.cobalt=Cobalt
@@ -863,15 +971,16 @@ ui.mininglevel.cobalt=Cobalt
 # Death messages
 death.attack.smeltery=%s a essayé de créer un personnage fondu
 death.attack.splinter=%s a reçu une écharde. Elle devait être énorme
-death.attack.bleed=%1$s a saigné à mort de l'attaque de %2$s
-death.attack.bleed.item=%1$s a saigné à mort de l'attaque de %2$s avec %3$s
+death.attack.bleed=%1$s s'est vidé de son sang à cause de l'attaque de %2$s
+death.attack.bleed.item=%1$s s'est vidé de son sang à cause de l'attaque de %2$s avec %3$s
 
 message.mending_moss.not_enough_levels=La mousse de raccommodage requiert au minimum %s niveaux
-tconstruct.channel.connected.in=Mettre de côté pour couler vers l'intérieur
-tconstruct.channel.connected.out=Mettre de côté pour couler vers l'extérieur
-tconstruct.channel.connected.none=Interdit de couler sur le côté
-tconstruct.channel.connected_down.allow=Autorisé de couler en bas
-tconstruct.channel.connected_down.disallow=Interdit de couler en bas
+message.piggybackpack.cannot_pick_up=Cette créature ne peut pas être ramassée
+tconstruct.channel.connected.in=Faire couler ce côté vers l'intérieur
+tconstruct.channel.connected.out=Faire couler ce côté vers l'extérieur
+tconstruct.channel.connected.none=Écoulement interdit sur ce côté
+tconstruct.channel.connected_down.allow=Écoulement vers le bas autorisé
+tconstruct.channel.connected_down.disallow=Écoulement vers le bas interdit
 
 ######################
 # GUI Error messages #
@@ -881,30 +990,33 @@ gui.error=ERREUR
 gui.warning=ALERTE
 # GUI Errors from the different Tinker Tables
 gui.error.invalid_pattern=Le pochoir ne contient pas une pièce valide !
-gui.error.useless_tool_part=Cette pièce ne peut pas être utilisée pour fabriquer un outil !\nOu alors il manque des informations au matériau %s ou aucun outil n'utilise un(e) %s dans sa recette.
+gui.error.useless_tool_part=Cette pièce ne peut pas servir à fabriquer un outil !\nSoit il manque des informations sur le matériau %s, soit aucun outil n'utilise de pièce « %s » dans sa fabrication.
 gui.error.wrong_material_part=Une ou plusieurs pièces sont dans un matériau non supporté pour cet outil.
-gui.error.not_enough_durability=Manque de durabilité pour remplacer la pièce !\n%d a besoin de plus de durabilité.
+gui.error.not_enough_durability=Pas assez de durabilité pour remplacer des pièces !\nIl faut %d de durabilité en plus.
 gui.error.craftevent.tool.default=La fabrication de cet objet a été empêchée par un autre mod.
 gui.error.craftevent.modifier.default=La modification de cet objet avec ces objets a été empêchée par un autre mod.
-gui.error.craftevent.toolpart.default=La fabrication de cette partie d'outil a été empêchée par un autre mod.
-gui.error.craftevent.replace.default=Le remplacement ce cette partie d'outil a été empêché par un autre mod.
+gui.error.craftevent.toolpart.default=La fabrication de cette pièce d'outil a été empêchée par un autre mod.
+gui.error.craftevent.replace.default=Le remplacement de cette pièce d'outil a été empêché par un autre mod.
 # GUI Errors from modifiers
 gui.error.not_enough_modifiers=Pas assez de modificateurs. (%d nécessaire(s))
 gui.error.single_modifier=%s ne peut être appliqué qu'une fois.
 gui.error.max_level_modifier=Le niveau maximum pour %s est déjà atteint.
 gui.error.no_modifier_for_item=Aucun modificateur trouvé pour %s.
-gui.error.already_has_extratrait=Cet outil a déjà un embossement, il ne peut en avoir qu'un.
+gui.error.already_has_extratrait=Cet outil a déjà un gaufrage, il ne peut en avoir qu'un.
 gui.error.incompatible_modifiers=Les modificateurs %s et %s ne peuvent pas être ajoutés ensemble
 gui.error.incompatible_trait=Le modificateur %s ne peut pas être utilisé avec le trait %s
 gui.error.incompatible_enchantments=Le modificateur %s ne peut pas être combiné avec l'enchantement %s
 gui.error.no_rename=Cet outil ne peut pas être renommé
+gui.error.input_slots_not_empty=Les emplacements d'entrée ne sont pas vides
+# GUI Warning from deconstructing tools
+gui.warning.deconstruct_tool=§cDémonter cet outil détruira tous les modificateurs et traits !
 
 ################
 #     GUIs     #
 ################
 
 # General things used in multiple GUIs
-gui.general.hover=Survolez les paragraphes pour plus d'info
+gui.general.hover=Survolez les entrées pour plus d'informations
 gui.general.temperature.celsius=%s°C
 gui.general.temperature.kelvin=%sK
 
@@ -924,18 +1036,20 @@ gui.stenciltable.name=Table à pochoirs
 
 # PartBuilder
 gui.partbuilder.name=Table de construction
-gui.partcrafter.name=Établi
-gui.partbuilder.info=Ici vous pouvez créer les parties des outils pour exaucer toutes vos fantaisies Tinker.\n\nPour fabriquer une pièce, placez son pochoir dans l'emplacement de gauche. Les deux emplacements restants contiendront le(s) matériau(x) que vous voulez utilisez pour la fabrication.
+gui.partcrafter.name=Fabricant de pièces
+gui.partbuilder.info=Ici, vous pouvez fabriquer des pièces d'outil pour exaucer toutes vos fantaisies de Tinker.\n\nPour fabriquer une pièce, placez son pochoir dans l'emplacement de gauche. Les deux autres emplacements contiennent le matériau dans lequel vous voulez fabriquer votre pièce.
 gui.partbuilder.material_value=Valeur du matériau : %s %s
 
 # Tool Station/Forge
-gui.toolstation.name=Établi en bois
-gui.toolforge.name=Établi en métal
-gui.toolstation.repair=Réparer & ùodifier
+gui.toolstation.name=Station d'outils
+gui.toolforge.name=Forge d'outils
+gui.toolstation.repair=Réparer & modifier
 gui.toolstation.traits=Traits
 gui.toolstation.components=Composants
 gui.toolstation.info=Le principal moyen pour réparer ou changer vos outils. Placez un outil et un matériau dans la partie gauche pour commencer.
 gui.toolstation.noTraits=Aucun :[
+gui.toolstation.deconstruct=Démonter
+gui.toolstation.deconstruct.info=Placez un outil dans l'emplacement de sortie à droite pour le démonter, si l'outil :\n- N'est pas endommagé\n- Peut être fabriqué dans la table actuelle\n- N'est pas un artefact scellé (Tinkers' Evolution)\n- A assez d'XP (Tinkers' Tool Leveling)
 
 # Pattern Chest
 gui.patternchest.name=Coffre à pochoirs
@@ -947,31 +1061,34 @@ gui.partchest.name=Coffre à pièces détachées
 # Smeltery
 gui.smeltery.name=Fonderie
 gui.smeltery.progress.no_recipe=L'objet ne peut pas être fondu
+gui.smeltery.progress.no_fuel=Aucun combustible valide dans la fonderie
 gui.smeltery.progress.no_heat=Pas assez de chaleur pour faire fondre cet objet
 gui.smeltery.progress.no_space=Pas assez de place dans la fonderie
 gui.smeltery.fuel=Combustible
 gui.smeltery.fuel.empty=Pas de combustible trouvé
-gui.smeltery.fuel.invalid=§4%s n'est pas un combustile valide pour la fonderie !
+gui.smeltery.fuel.invalid=§4%s n'est pas un combustible valide pour la fonderie !
 gui.smeltery.fuel.heat=Température : %d
-gui.smeltery.capacity=Capacité
-gui.smeltery.capacity_available=Libre
+gui.smeltery.capacity=Capacité :
+gui.smeltery.capacity_available=Libre :
 gui.smeltery.capacity_used=Utilisé :
 gui.smeltery.liquid.kilobucket=kb
 gui.smeltery.liquid.bucket=b
 gui.smeltery.liquid.millibucket=mb
-gui.smeltery.liquid.ingot=Lingot
-gui.smeltery.liquid.nugget=Pépite
-gui.smeltery.liquid.block=Bloc
-gui.smeltery.liquid.gem=Gemme
+gui.smeltery.liquid.ingot=Lingots
+gui.smeltery.liquid.nugget=Pépites
+gui.smeltery.liquid.block=Blocs
+gui.smeltery.liquid.gem=Gemmes
 
 # Seared Furnace
-gui.searedfurnace.name=Four sombre
-gui.searedfurnace.progress.complete=L'objet a fini de fondre
-gui.searedfurnace.progress.no_recipe=L'objet ne peut pas être cuisiné
+gui.searedfurnace.name=Four calciné
+gui.searedfurnace.progress.complete=L'objet a fini de cuire
+gui.searedfurnace.progress.no_recipe=L'objet ne peut pas être cuit
+gui.searedfurnace.progress.no_fuel=Aucun combustible valide dans le four calciné
+gui.searedfurnace.progress.no_heat=Pas assez de chaleur pour cuire cet objet
 gui.searedfurnace.progress.no_space=Le résultat est trop grand pour tenir dans l'emplacement
 
 # Tinker Tank
-gui.tinkertank.name=Tank de Tinker
+gui.tinkertank.name=Réservoir de Tinker
 
 # These GUIs don't appear in game, but the titles can be viewed using the crafting station
 gui.itemrack.name=Étagère à objets
@@ -981,21 +1098,41 @@ gui.dryingrack.name=Étagère de séchage
 gui.jei.smelting.title=En fusion
 gui.jei.alloy.title=Alliage en cours
 gui.jei.casting.title=Fonte
-gui.jei.casting.consume=Pochoir consommé !
+gui.jei.casting.table.title=Fonte sur table
+gui.jei.casting.basin.title=Fonte en bassin
+gui.jei.casting.consume=Moule consommé !
+gui.jei.casting.time=%d s
 gui.jei.drying.title=Séchage
+gui.jei.entitymelting.title=Fusion d'entités
+gui.jei.severing.title=Décapitation
+gui.jei.smeltery_damage.info=mb / tick de dégâts
+gui.jei.material.harvest=Statistiques de récolte du matériau
+gui.jei.material.ranged=Statistiques à distance du matériau
+gui.jei.material.projectile=Statistiques de projectile du matériau
+gui.jei.material.armor=Statistiques d'armure du matériau
+gui.jei.material.openbook=Ouvrir %s
+
+gui.jei.severing.item_with_beheading=Outil avec Décapitation
 
 # WAILA Plugin
 gui.waila.tank.fluid=Liquide : %s
-gui.waila.tank.amount=Montant : %d / %d mb
+gui.waila.tank.amount=Quantité : %d / %d mb
 gui.waila.tank.empty=Vide
-gui.waila.casting.progress=Progrès : %s
+gui.waila.casting.progress=Progression : %s
 gui.waila.casting.recipe=Recette : %s
 
-option.tconstruct.tank=Réservoir
-option.tconstruct.casting=Moulage
+option.tconstruct.tank=Liquide du réservoir
+option.tconstruct.casting=Recette de fonte
 option.tconstruct.progress=Progression de la recette
 
 
 # Config
 config.synced.restart=Votre configuration a été mise à jour pour correspondre au serveur. Relancez Minecraft.
 config.synced.ok=Configuration synchronisée avec le serveur.
+
+# Cles propres au francais (ordre des mots des noms d'objets)
+item.tconstruct.pattern.name_lowercase=Pochoir à %s
+item.tconstruct.cast.name_lowercase=Moule à %s
+item.tconstruct.clay_cast.name_lowercase=Moule en argile à %s
+materials.prefix.default=%1$s en %2$s
+materials.prefix.combined=%1$s (%2$s)
